@@ -1,0 +1,173 @@
+- [ ] Figure this out
+```
+  AssetBuilder: C: [Trace] = D:/o3de-repos/o3de/Code/Framework/AzCore/AzCore/RTTI/BehaviorContext.cpp(107): 'bool __cdecl AZ::ValidateAzEventDescription(const class AZ::BehaviorContext &,const class AZ::Behav
+  iorMethod &)'
+  AssetBuilder: C: [Type] = Trace::Error
+  AssetBuilder: E: BehaviorContext: AzEventDescription only contains names for 1 parameters, while the AZ::Event(On PlayerId Changed Event) accepts 0 parameters
+```
+- [ ] Diffuse probe grid crashes, investigate.
+- [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
+- [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
+- [ ] Fix up the inconsistent fast math defines and settings.
+- [ ] AP branch token mismatch from causes skipping waiting for criticals.
+- [ ] This can happen if branch token is updated.
+- [ ] We have to figure out a way to use PDBs on windows and dbgs in our releases on Linux.
+- [ ] Can't delete an empty folder or a folder with only ignored items, "Wildcard search did not match any files."
+- [ ] Algorithms.CopyBackwardFastCopy
+- [ ] Find another way to deal with view resizing timer code
+- [ ] Reinstate https://github.com/o3de/o3de/pull/19243 
+- [ ] figure a way to get rid of "Warning: attempted to assign out of range" on startup.  we already know its benign but it looks bad.
+- [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
+- [ ] don't duplicate scan folders in AP in the DB - like the registry folder is automatically added, as is assets of a gem. Ignore dupes when adding scan folders in the API
+- [ ] Update other 3p to follow the pattern in miniaudio!
+- [ ] Update openmesh to take advantage of the [] operators, possibly consider going back to a prebuilt package sad face
+- [ ] Update multiplayer to have which mobile passes to enable in AP regset file.
+- [ ] Extract ap platforms from the big setreg file to its own for easy override
+- [ ] Miniaudio:  Make sure it uses null audio where it should, like in builders!
+- [ ] See if there's some way to refresh old asset references on data at rest in prefabs.
+  - This is more about the problem where a prefab has a reference to data at rest, like, a spawner in a prefab
+    with a generic asset on it, that asset is pinned and not updated when it is refreshed on disk.
+  - currently people get around it by making sure they always connect to the reload bus and always use the passed in asset, because that invokes GetAsset, 
+    which always returns the freshest copy.
+
+
+The 2 branches are called
+fix_assetprocessor_on_demand_processing  (contains all the stuff)
+and fix_assetprocessor_dependency_ordering (new branch)
+
+- [ ] DELAYED Move openmesh to our own clone.
+
+- [ ] Investigate "import blendshape animations"
+- [ ] Figure out and test inotify handles on Linux, open files too.
+
+- [ ] clang19 PhysX fix https://github.com/NVIDIA-Omniverse/PhysX/issues/413
+
+// unsigned compares are not supported on x86
+PX_FORCE_INLINE VecU16V V4U16CompareGt(VecU16V a, VecU16V b)
+{
+	const __m128i signBit = _mm_set1_epi16(static_cast<std::int16_t>(0x8000));
+
+	__m128i a_i = _mm_xor_si128(_mm_castps_si128(a), signBit);
+	__m128i b_i = _mm_xor_si128(_mm_castps_si128(b), signBit);
+	__m128i result = _mm_cmpgt_epi16(a_i, b_i);
+
+	return _mm_castsi128_ps(result); // Back to __m128
+
+}
+
+PX_FORCE_INLINE VecU16V V4I16CompareGt(VecU16V a, VecU16V b)
+{
+	return internalWindowsSimd::m128_I2F(
+	    _mm_cmpgt_epi16(internalWindowsSimd::m128_F2I(a), internalWindowsSimd::m128_F2I(b)));
+}
+
+PX_FORCE_INLINE Vec4V Vec4V_From_VecU32V(VecU32V a)
+{
+	// Cast __m128 (actually storing ints) to __m128i, convert to float
+	return _mm_cvtepi32_ps(_mm_castps_si128(a));
+}
+
+PX_FORCE_INLINE VecU32V U4LoadXYZW(PxU32 x, PxU32 y, PxU32 z, PxU32 w)
+{
+__m128i v = _mm_set_epi32((int)w, (int)z, (int)y, (int)x);
+return _mm_castsi128_ps(v); // Store as __m128 for compatibility
+}
+
+- [ ] Stop sending certain messages about files compiled, to the builders (profile with sleepy)
+- [ ] Don't call GetNextPendingJob as part of IsIdle(), optimize it somehow to ask directly maybe?
+- [ ] GetNextPendingJob -> IsInQueue s a hot spot, it looks like QMap::Contains uses findnode -> lowerBound -> LessThan operator, which is super expensive
+  due to AssetProcessor::QueueElementID::operator<	Asset Processor	C:\o3de-repos\o3de\Code\Tools\AssetProcessor\native\resourcecompiler\RCCommon.cpp	72	0x7ff77ed71285
+  absolute path compare is expensive.  Its probably because we have no way of skipping this check if we already escalated its dependencies.
+- [ ] "Asset processor working" showing when its counting down already.  Show some activity
+- [ ] fix the freakin asset browsers search, something is super broken about how it treats folders.
+- [ ] AB fix gems to be all at the same node level, not "C: / .. //" etc nonsense.
+- [ ] newspaper game slow runspeed investigate.
+  - seems to be material init / garbage collect
+  - a lot is going to push/pop locale.  Maybe we can just assume C locale for the entire application - test with PL.PL and such
+- [ ] Make some o3de reference models in stl, dae, obj, gltf2, and fbx.
+- [ ] getting started on GitHub docs needs an update.
+- [ ] "requests yanked" warning (requests library needs security update)
+
+
+WARNING: The candidate selected for download or install is a yanked version: 'requests' candidate (version 2.32.0 at https://files.pythonhosted.org/packages/24/e8/09e8d662a9675a4e4f5dd7a8e6127b463a091d2703ed931a64aa66d00065/requests-2.32.0-py3-none-any.whl (from https://pypi.org/simple/requests/) (requires-python:>=3.8))
+Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
+
+- [ ] make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175
+- [ ] Import messup, need to figure out how to fix the user settings freezing the "assimp use root" setting.
+
+- [ ] Investigate no hot reload for fbx https://github.com/o3de/o3de/issues/3612
+
+
+- [ ] Fix AP wait on startup first time
+  - [ ] fix display of recount on splash screen
+  - [ ] Elminate use of qtconcurrent
+  - [ ] Lots of connection sends to builders about jobs starting, finishing, copy files starting, finishing...
+
+  - [ ] Why does analyzing queue build up so high after it hits 0 and why does that then take so long to empty?
+
+  - [ ] INVESTIGATE: "~UpdateJobDependency: Failed to find builder dependency for" - maybe move it to debug?
+  - [ ] why are copy jobs slow?  network saturation ? 
+  - [ ] .ts can be sync-compiled, does not need to be critical, but it should be high prior.
+
+- [ ] Usability, maybe make qt number fields accept . even in , locales.
+- [ ] asset browser issues, where it doesn't "see" the other trees, only engine assets folder.
+- [ ] eliminate all GHA-AR problems 
+ - [ ] (test_parallel_batched_1_pass_1_fail_1_crash)
+  - [ ] test_batched_1_pass_1_fail_1_crash
+
+- [ ] why is the AWS repo at https://github.com/aws/o3de-repo.git dying
+- [ ] camera speed issue
+- [ ] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
+  - [ ] This could actually just be jobs being cancelled.  Investigate.
+- [ ] Builder ASAN
+- [ ] Figure a better way to assign assets in lua
+- [ ] ap zombies on linux
+- [ ] installer
+- [ ] remove boto from requirements.txt
+- [ ] resurrect the gpu tests for atom?
+- [ ] test pong tutorial?
+- [ ] Fix android!  it shouldn't be packing all assets
+- [ ] Why does `server` not use `server` assets anymore?  set reg doesn't set it... assetprocessor does not make it.
+
+
+- [ ] add more modifiers and maybe check the URDF importer?  Modifier as in "import target coord system" modifier in FBX settings
+->DataElement(AZ::Edit::UIHandlers::ComboBox, &CoordinateSystemRule::m_targetCoordinateSystem,
+    "Facing direction",
+    "Change the direction the actor/motion will face by applying a post transformation to the data.")
+    ->EnumAttribute(CoordinateSystem::ZUpNegativeYForward, "Do nothing")
+    ->EnumAttribute(CoordinateSystem::ZUpPositiveYForward, "Rotate 180 degrees around the up axis")
+    ->Attribute(AZ::Edit::Attributes::Visibility, &CoordinateSystemRule::GetBasicVisibility)
+    ->Attribute(AZ::Edit::Attributes::ChangeNotify, AZ::Edit::PropertyRefreshLevels::AttributesAndValues)
+->DataElement("NodeListSelection", &CoordinateSystemRule::m_originNodeName,
+-----------
+
+DONE
+- [x] Make it always say "using o3de from ..." in configure
+  - It does.  But I'm adding more information.
+- [x] ROSBOT (crash on reload after reprocess)
+- [x] why the higher cache ops in ccache in profile? replicate the pipeline.
+- [x]  Fix space in folder names
+- [x] Fix installer o3de.sh to de-symlink
+- [x] remove chm Code\Legacy\CrySystem\ConsoleHelpGen.cpp
+- [x] restricted issue (don't REQUIRE restricted and dont look at other projects)
+- [x] android setup fix for latest gradle and whatever
+- [x] eliminate all cmake errors on configure
+- [x] DONE https://github.com/o3de/o3de/issues/19015 (no change notify for containers)
+- [x] DONE  https://github.com/o3de/o3de/issues/17610 - dont trigger copy move on asset browser back to same place
+     - [X] While you're at it, fix the drag action sensitivity for ab
+- [x] DONE Make sure space transforms in import of STL and others actually do something.
+  - they work fine, but more modifiers could be useful with better names "Rotate 180
+
+- [x] CLOSED https://github.com/o3de/o3de/pull/18875 - slice builder -> lyshine
+- [x] DONE - AP FIXES
+  - [x] Investigate the reason why escalation isn't working
+  - [x] Reduce max cpu by 2 and reserve them for critical and escalated (escalated first). Make sure escalated sorts above critical (its NEEDED NOW)
+  - [x] Watch out for sync compile coming from or being used in a builder application.
+  - [x] shader jobs fail:  - [ ] 6/9/2025 1:54 PM | ERROR | origin: AssetBuilder | ShaderVariantListBuilder: Error during CreateJobs: Shader doesn't exist yet
+  - [x] AP Batch should use all cpus
+- [x] DONE  Fix cloth
+
+- [x] DONE Switch miniaudio with the real deal.
+  - [x] Make sure ogg vorbis files actually play, something used to be weird about ability to use them in some Enum.
+- [x] DONE  Figure out why pending could get stuck!
+- [x] DONE revert the view resizing timer code.
