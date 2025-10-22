@@ -1,6 +1,5 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
-
 - [ ] Move openmesh to our own clone.
 - [ ] Figure this out:
 ```
@@ -40,6 +39,9 @@
 
 - [ ] Investigate "import blendshape animations" not working without really finicky blendshape names
 - [ ] Figure out and test inotify handles on Linux, open files too.
+- [ ] FBX - See if there's a simple way to impl builtin materials, so that mateiral overrides are not required.
+     - preferably by an overrideable python "material associator" script that tech art can modify for their studio
+     - include "find this texture" code in there too.
 - [ ] clang19 PhysX fix https://github.com/NVIDIA-Omniverse/PhysX/issues/413 - only appears to affect windows msvc clang?
    - check if I patched this locally and just forgot...
 ```cpp
