@@ -1,8 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 
-- [ ] DELAYED Move openmesh to our own clone.
-- [ ] Figure this out
+- [ ] Move openmesh to our own clone.
+- [ ] Figure this out:
 ```
   AssetBuilder: C: [Trace] = D:/o3de-repos/o3de/Code/Framework/AzCore/AzCore/RTTI/BehaviorContext.cpp(107): 'bool __cdecl AZ::ValidateAzEventDescription(const class AZ::BehaviorContext &,const class AZ::Behav
   iorMethod &)'
