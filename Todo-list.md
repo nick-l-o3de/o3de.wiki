@@ -16,14 +16,16 @@
 - [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
 - [ ] Fix up the inconsistent fast math defines and settings.
 - [ ] AP branch token mismatch from causes skipping waiting for criticals.
-- [ ] This can happen if branch token is updated.
-- [ ] We have to figure out a way to use PDBs on windows and dbgs in our releases on Linux.
+    -  This can happen if branch token is updated.
+- [ ] We have to figure out a way to use PDBs on windows and dbgs in our releases on Linux.  Basically rework debug syms.
 - [ ] Can't delete an empty folder or a folder with only ignored items, "Wildcard search did not match any files."
-- [ ] Algorithms.CopyBackwardFastCopy
-- [ ] Find another way to deal with view resizing timer code
-- [ ] Reinstate https://github.com/o3de/o3de/pull/19243 
+- [ ] Algorithms.CopyBackwardFastCopy is spewing errors for some unknown reason in GHA.  CCAche issue? Bad linkage?
+- [ ] Find another way to deal with view resizing timer code... we can't just skip resizes.
+- [ ] Reinstate https://github.com/o3de/o3de/pull/19243 after fixing it.
 - [ ] figure a way to get rid of "Warning: attempted to assign out of range" on startup.  we already know its benign but it looks bad.
 - [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
+   - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
+   - branch: and fix_assetprocessor_dependency_ordering (new branch)
 - [ ] don't duplicate scan folders in AP in the DB - like the registry folder is automatically added, as is assets of a gem. Ignore dupes when adding scan folders in the API
 - [ ] Update other 3p to follow the pattern in miniaudio!
 - [ ] Update openmesh to take advantage of the [] operators, possibly consider going back to a prebuilt package sad face
@@ -35,10 +37,6 @@
     with a generic asset on it, that asset is pinned and not updated when it is refreshed on disk.
   - currently people get around it by making sure they always connect to the reload bus and always use the passed in asset, because that invokes GetAsset, 
     which always returns the freshest copy.
-
-- [ ] Add a progress indicator for when the editor is paused compiling an asset.
-branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
-branch: and fix_assetprocessor_dependency_ordering (new branch)
 
 - [ ] Investigate "import blendshape animations" not working without really finicky blendshape names
 - [ ] Figure out and test inotify handles on Linux, open files too.
