@@ -1,3 +1,7 @@
+* See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
+
+
+- [ ] DELAYED Move openmesh to our own clone.
 - [ ] Figure this out
 ```
   AssetBuilder: C: [Trace] = D:/o3de-repos/o3de/Code/Framework/AzCore/AzCore/RTTI/BehaviorContext.cpp(107): 'bool __cdecl AZ::ValidateAzEventDescription(const class AZ::BehaviorContext &,const class AZ::Behav
@@ -5,6 +9,8 @@
   AssetBuilder: C: [Type] = Trace::Error
   AssetBuilder: E: BehaviorContext: AzEventDescription only contains names for 1 parameters, while the AZ::Event(On PlayerId Changed Event) accepts 0 parameters
 ```
+
+- [ ] Investigate:  Multiplayer client disconnect, then reconnect, causes prediction failures and other issues.
 - [ ] Diffuse probe grid crashes, investigate.
 - [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
 - [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
@@ -30,18 +36,15 @@
   - currently people get around it by making sure they always connect to the reload bus and always use the passed in asset, because that invokes GetAsset, 
     which always returns the freshest copy.
 
+- [ ] Add a progress indicator for when the editor is paused compiling an asset.
+branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
+branch: and fix_assetprocessor_dependency_ordering (new branch)
 
-The 2 branches are called
-fix_assetprocessor_on_demand_processing  (contains all the stuff)
-and fix_assetprocessor_dependency_ordering (new branch)
-
-- [ ] DELAYED Move openmesh to our own clone.
-
-- [ ] Investigate "import blendshape animations"
+- [ ] Investigate "import blendshape animations" not working without really finicky blendshape names
 - [ ] Figure out and test inotify handles on Linux, open files too.
-
-- [ ] clang19 PhysX fix https://github.com/NVIDIA-Omniverse/PhysX/issues/413
-
+- [ ] clang19 PhysX fix https://github.com/NVIDIA-Omniverse/PhysX/issues/413 - only appears to affect windows msvc clang?
+   - check if I patched this locally and just forgot...
+```cpp
 // unsigned compares are not supported on x86
 PX_FORCE_INLINE VecU16V V4U16CompareGt(VecU16V a, VecU16V b)
 {
@@ -72,53 +75,44 @@ PX_FORCE_INLINE VecU32V U4LoadXYZW(PxU32 x, PxU32 y, PxU32 z, PxU32 w)
 __m128i v = _mm_set_epi32((int)w, (int)z, (int)y, (int)x);
 return _mm_castsi128_ps(v); // Store as __m128 for compatibility
 }
+```
 
-- [ ] Stop sending certain messages about files compiled, to the builders (profile with sleepy)
-- [ ] Don't call GetNextPendingJob as part of IsIdle(), optimize it somehow to ask directly maybe?
-- [ ] GetNextPendingJob -> IsInQueue s a hot spot, it looks like QMap::Contains uses findnode -> lowerBound -> LessThan operator, which is super expensive
+- [ ] AP: Stop sending certain messages about files compiled, to the builders (profile with sleepy)
+- [ ] AP: Don't call GetNextPendingJob as part of IsIdle(), optimize it somehow to ask directly maybe?
+- [ ] AP: GetNextPendingJob -> IsInQueue s a hot spot, it looks like QMap::Contains uses findnode -> lowerBound -> LessThan operator, which is super expensive
   due to AssetProcessor::QueueElementID::operator<	Asset Processor	C:\o3de-repos\o3de\Code\Tools\AssetProcessor\native\resourcecompiler\RCCommon.cpp	72	0x7ff77ed71285
   absolute path compare is expensive.  Its probably because we have no way of skipping this check if we already escalated its dependencies.
-- [ ] "Asset processor working" showing when its counting down already.  Show some activity
-- [ ] fix the freakin asset browsers search, something is super broken about how it treats folders.
-- [ ] AB fix gems to be all at the same node level, not "C: / .. //" etc nonsense.
+- [ ] Editor splash: "Asset processor working" showing when its counting down already.  Show some activity
+- [ ] fix the fasset browsers search, something is super broken about how it treats folders.
+- [ ] AssetBrowser: fix gems to be all at the same node level, not "C: / .. //" etc nonsense.
 - [ ] newspaper game slow runspeed investigate.
   - seems to be material init / garbage collect
   - a lot is going to push/pop locale.  Maybe we can just assume C locale for the entire application - test with PL.PL and such
 - [ ] Make some o3de reference models in stl, dae, obj, gltf2, and fbx.
 - [ ] getting started on GitHub docs needs an update.
 - [ ] "requests yanked" warning (requests library needs security update)
-
-
+```
 WARNING: The candidate selected for download or install is a yanked version: 'requests' candidate (version 2.32.0 at https://files.pythonhosted.org/packages/24/e8/09e8d662a9675a4e4f5dd7a8e6127b463a091d2703ed931a64aa66d00065/requests-2.32.0-py3-none-any.whl (from https://pypi.org/simple/requests/) (requires-python:>=3.8))
 Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
+```
 
 - [ ] make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175
 - [ ] Import messup, need to figure out how to fix the user settings freezing the "assimp use root" setting.
-
 - [ ] Investigate no hot reload for fbx https://github.com/o3de/o3de/issues/3612
-
-
 - [ ] Fix AP wait on startup first time
   - [ ] fix display of recount on splash screen
-  - [ ] Elminate use of qtconcurrent
+  - [ ] Eliminateuse of qtconcurrent
   - [ ] Lots of connection sends to builders about jobs starting, finishing, copy files starting, finishing...
-
   - [ ] Why does analyzing queue build up so high after it hits 0 and why does that then take so long to empty?
-
-  - [ ] INVESTIGATE: "~UpdateJobDependency: Failed to find builder dependency for" - maybe move it to debug?
   - [ ] why are copy jobs slow?  network saturation ? 
   - [ ] .ts can be sync-compiled, does not need to be critical, but it should be high prior.
 
 - [ ] Usability, maybe make qt number fields accept . even in , locales.
-- [ ] asset browser issues, where it doesn't "see" the other trees, only engine assets folder.
 - [ ] eliminate all GHA-AR problems 
  - [ ] (test_parallel_batched_1_pass_1_fail_1_crash)
   - [ ] test_batched_1_pass_1_fail_1_crash
-
-- [ ] why is the AWS repo at https://github.com/aws/o3de-repo.git dying
 - [ ] camera speed issue
-- [ ] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
-  - [ ] This could actually just be jobs being cancelled.  Investigate.
+
 - [ ] Builder ASAN
 - [ ] Figure a better way to assign assets in lua
 - [ ] ap zombies on linux
@@ -171,3 +165,5 @@ DONE
   - [x] Make sure ogg vorbis files actually play, something used to be weird about ability to use them in some Enum.
 - [x] DONE  Figure out why pending could get stuck!
 - [x] DONE revert the view resizing timer code.
+- [x] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
+  - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
