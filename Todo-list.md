@@ -140,7 +140,8 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [ ] Why does `server` not use `server` assets anymore?  set reg doesn't set it... assetprocessor does not make it.
 
 
-- [ ] add more modifiers and maybe check the URDF importer?  Modifier as in "import target coord system" modifier in FBX settings
+- [ ] add more modifiers and maybe check the URDF importer?  Modifier as in "import target coord system" modifier in FBX settings:
+```
 ->DataElement(AZ::Edit::UIHandlers::ComboBox, &CoordinateSystemRule::m_targetCoordinateSystem,
     "Facing direction",
     "Change the direction the actor/motion will face by applying a post transformation to the data.")
@@ -149,6 +150,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
     ->Attribute(AZ::Edit::Attributes::Visibility, &CoordinateSystemRule::GetBasicVisibility)
     ->Attribute(AZ::Edit::Attributes::ChangeNotify, AZ::Edit::PropertyRefreshLevels::AttributesAndValues)
 ->DataElement("NodeListSelection", &CoordinateSystemRule::m_originNodeName,
+```
 -----------
 
 DONE
