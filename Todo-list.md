@@ -21,7 +21,23 @@
 - [ ] Algorithms.CopyBackwardFastCopy is spewing errors for some unknown reason in GHA.  CCAche issue? Bad linkage?
 - [ ] Find another way to deal with view resizing timer code... we can't just skip resizes.
 - [ ] Reinstate https://github.com/o3de/o3de/pull/19243 after fixing it.
-- [ ] figure a way to get rid of "Warning: attempted to assign out of range" on startup.  we already know its benign but it looks bad.
+- [ ] Fix startup warnings.
+```
+[Warning] (System) - <Audio>: Running without any AudioSystem!
+[Warning] XML reader: Can't open file (@user@/Editor/EditorEventLog.xml)
+[Warning] (Az Console) - attempted to assign out of range value -128
+[Warning] XML reader: Can't open file (F:/Projects/o3de/TestProject02/user/Sandbox/Macros.xml)
+[Warning] (Application) - 'IsPrefabSystemEnabled' is deprecated, the editor only supports prefabs for level editing.
+[Warning] (SandboxIntegration) - Unable to find icon path "Editor/Icons/Components/FlyCameraInput.svg" for component type: Fly Camera Input
+[Warning] (AssetContainer) - Asset lightingpresets/thumbnail.lightingpreset.azasset ({4F3761EF-E279-5FDD-98C3-EF90F924FBAC}:0) references/depends on asset {A5767C6B-5DB4-5999-A717-4587BEDF5CDE}:bb8 which does not exist in the catalog and cannot be loaded.
+[Warning] (AssetContainer) - Asset lightingpresets/thumbnail.lightingpreset.azasset ({4F3761EF-E279-5FDD-98C3-EF90F924FBAC}:0) references/depends on asset {A5767C6B-5DB4-5999-A717-4587BEDF5CDE}:7d0 which does not exist in the catalog and cannot be loaded.
+[Error] (PassFactory) - FAILED TO CREATE PASS [DiffuseProbeGridUpdatePass]. Could not find pass template [DiffuseProbeGridUpdatePassTemplate]
+[Warning] (Az Console) - attempted to assign out of range value 112
+[Error] (PassFactory) - FAILED TO CREATE PASS [DiffuseProbeGridUpdatePass]. Could not find pass template [DiffuseProbeGridUpdatePassTemplate]
+[Warning] (AssetManager) - GetAsset called for asset which does not exist in asset catalog and cannot be loaded. Asset may be missing, not processed or moved. AssetId: {A5767C6B-5DB4-5999-A717-4587BEDF5CDE}:bb8
+[Warning] (AssetManager) - GetAsset called for asset which does not exist in asset catalog and cannot be loaded. Asset may be missing, not processed or moved. AssetId: {A5767C6B-5DB4-5999-A717-4587BEDF5CDE}:7d0
+[Warning] (AssetDatabase) - Load time threshold exceeded: LoadAssetData call for lightingpresets/thumbnail.lightingpreset.azasset took 1726 ms to load 1007 bytes (  0.5698 KB/s)
+```
 - [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
    - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
    - branch: and fix_assetprocessor_dependency_ordering (new branch)
