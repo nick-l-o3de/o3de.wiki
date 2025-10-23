@@ -9,6 +9,9 @@
   AssetBuilder: E: BehaviorContext: AzEventDescription only contains names for 1 parameters, while the AZ::Event(On PlayerId Changed Event) accepts 0 parameters
 ```
 
+Investigate - https://discord.com/channels/805939474655346758/1430657384577241219 - multiplayer export issues
+
+
 - [ ] Investigate:  Multiplayer client disconnect, then reconnect, causes prediction failures and other issues.
 - [ ] Diffuse probe grid crashes, investigate.
 - [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
