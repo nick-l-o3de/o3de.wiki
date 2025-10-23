@@ -12,7 +12,7 @@
 Investigate - https://discord.com/channels/805939474655346758/1430657384577241219 - multiplayer export issues
 
 
-- [ ] Investigate:  Multiplayer client disconnect, then reconnect, causes prediction failures and other issues.
+- [ ] Investigate:  Multiplayer client disconnect, then reconnect, causes prediction failures and other issues.  Related to not calling unloadlevel (?)
 - [ ] Diffuse probe grid crashes, investigate.
 - [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
 - [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
