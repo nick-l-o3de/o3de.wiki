@@ -142,7 +142,7 @@ return _mm_castsi128_ps(v); // Store as __m128 for compatibility
 WARNING: The candidate selected for download or install is a yanked version: 'requests' candidate (version 2.32.0 at https://files.pythonhosted.org/packages/24/e8/09e8d662a9675a4e4f5dd7a8e6127b463a091d2703ed931a64aa66d00065/requests-2.32.0-py3-none-any.whl (from https://pypi.org/simple/requests/) (requires-python:>=3.8))
 Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 ```
-
+- [ ] why does it take such a long time to open big script canvases?  Anything easy?
 - [ ] make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175
 - [ ] Import messup, need to figure out how to fix the user settings freezing the "assimp use root" setting.
 - [ ] Investigate no hot reload for fbx https://github.com/o3de/o3de/issues/3612
