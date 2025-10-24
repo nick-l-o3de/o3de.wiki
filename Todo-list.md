@@ -1,6 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
-- [ ] Move openmesh to our own clone.
+### Todo
 - [ ] Figure AR linux failure out
 ```
  =================================== FAILURES ===================================
@@ -45,7 +45,6 @@ Investigate - https://discord.com/channels/805939474655346758/143065738457724121
 - [ ] Diffuse probe grid crashes, investigate.
 - [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
 - [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
-- [ ] Fix up the inconsistent fast math defines and settings.
 - [ ] AP branch token mismatch from causes skipping waiting for criticals.
     -  This can happen if branch token is updated.
 - [ ] We have to figure out a way to use PDBs on windows and dbgs in our releases on Linux.  Basically rework debug syms.
@@ -185,7 +184,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 ```
 -----------
 
-DONE
+### DONE (25.10, 25.04)
 - [x] Make it always say "using o3de from ..." in configure
   - It does.  But I'm adding more information.
 - [x] ROSBOT (crash on reload after reprocess)
@@ -217,3 +216,8 @@ DONE
 - [x] DONE revert the view resizing timer code.
 - [x] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
   - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
+
+### DONE ( > 25.10 )
+- [x] Move openmesh to our own clone.
+- [x] Fix up the inconsistent fast math defines and settings.
+- [x] android setup fix for latest gradle and whatever (again)
