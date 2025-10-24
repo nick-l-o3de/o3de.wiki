@@ -1,6 +1,35 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 - [ ] Move openmesh to our own clone.
+- [ ] Figure AR linux failure out
+```
+ =================================== FAILURES ===================================
+ __ TestEditorTest.test_single_crash_test[linux-AutomatedTesting-linux_editor] __
+ /data/workspace/o3de/AutomatedTesting/Gem/PythonTests/editor_test_testing/TestSuite_Main.py:129: in test_single_crash_test
+     result.assert_outcomes(failed=1)
+ E   AssertionError: assert {'errors': 0,...pped': 0, ...} == {'errors': 0,...pped': 0, ...}
+ E     Omitting 4 identical items, use -vv to show
+ E     Differing items:
+ E     {'failed': 0} != {'failed': 1}
+ E     {'passed': 1} != {'passed': 0}
+ E     Full diff:
+ E       {
+ E        'errors': 0,
+ E     -  'failed': 1,
+ E     ?            ^
+ E     +  'failed': 0,
+ E     ?            ^
+ E     -  'passed': 0,
+ E     ?            ^
+ E     +  'passed': 1,
+ E     ?            ^
+ E        'skipped': 0,
+ E        'xfailed': 0,
+ E        'xpassed': 0,
+ E       }
+
+
+```
 - [ ] Figure this out:
 ```
   AssetBuilder: C: [Trace] = D:/o3de-repos/o3de/Code/Framework/AzCore/AzCore/RTTI/BehaviorContext.cpp(107): 'bool __cdecl AZ::ValidateAzEventDescription(const class AZ::BehaviorContext &,const class AZ::Behav
