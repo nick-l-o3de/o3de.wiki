@@ -1,7 +1,9 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
+* Is global illumination broken
 
 ### Todo
-- [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/):
+- [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
+- [ ] Update docs to mention get python. 
 - [ ] Figure AR linux failure out
 ```
  =================================== FAILURES ===================================
