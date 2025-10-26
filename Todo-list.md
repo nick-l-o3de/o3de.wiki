@@ -4,6 +4,12 @@
 ### Todo
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
+- [ ] Investigate spurious allocation error in tests:
+```
+cmake --target AzTestRunner AzCore.Tests 
+AzTestRunner.exe AzCore.Tests AzRunBenchmarks 
+```
+
 - [ ] Figure AR linux failure out
 ```
  =================================== FAILURES ===================================
