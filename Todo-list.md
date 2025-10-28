@@ -1,7 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 * Is global illumination broken
 
-### Todo
+### Todo (in no particular order)
+
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
 - [ ] Investigate spurious allocation error in tests:
@@ -92,8 +93,7 @@ Investigate - https://discord.com/channels/805939474655346758/143065738457724121
     with a generic asset on it, that asset is pinned and not updated when it is refreshed on disk.
   - currently people get around it by making sure they always connect to the reload bus and always use the passed in asset, because that invokes GetAsset, 
     which always returns the freshest copy.
-
-- [ ] Investigate "import blendshape animations" not working without really finicky blendshape names
+- [ ] morph targets: Investigate "import blendshape animations" not working without really finicky blendshape names
 - [ ] Figure out and test inotify handles on Linux, open files too.
 - [ ] FBX - See if there's a simple way to impl builtin materials, so that mateiral overrides are not required.
      - preferably by an overrideable python "material associator" script that tech art can modify for their studio
