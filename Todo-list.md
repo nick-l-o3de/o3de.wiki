@@ -155,6 +155,8 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [ ] make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175
 - [ ] Import messup, need to figure out how to fix the user settings freezing the "assimp use root" setting.
 - [ ] Investigate no hot reload for fbx https://github.com/o3de/o3de/issues/3612
+- [ ] Improve AP display for `Builder is new or has changed` to specify exactly whats going on (is it new?  how did it change?)
+     - [ ] See if we can improve the cases where there's no real change to avoid slice rebuild.
 - [ ] Fix AP wait on startup first time
   - [ ] fix display of recount on splash screen
   - [ ] Eliminateuse of qtconcurrent
