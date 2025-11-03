@@ -5,6 +5,7 @@
 
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
+- [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
 - [ ] Investigate Script events changing while in the editor causing corruption.
 1. open the editor
 1. Create a script event asset
