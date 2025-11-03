@@ -5,6 +5,13 @@
 
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
+- [ ] Investigate Script events changing while in the editor causing corruption.
+1. open the editor
+1. Create a script event asset
+1. use the script event asset in script canvas, so have a scene with a script canvas in it that uses that script event
+1. save everything
+1. Modify the script event, by changing a paramter some how.
+1. Witness the error in the editor console
 - [ ] Investigate spurious allocation error in tests:
 ```
 cmake --target AzTestRunner AzCore.Tests 
