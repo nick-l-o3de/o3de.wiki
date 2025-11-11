@@ -6,6 +6,7 @@
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
 - [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
+- [ ] Profile why having materials showing up in the Asset Browser slows things down insanel (guessing thumbnail gen)
 - [ ] See about thinning out Legacy/CryCommon with things like WINAPI being declared for linux (InterlockedIncrement for example)
 - [ ] Investigate Script events changing while in the editor causing corruption.
 1. open the editor
