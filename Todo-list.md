@@ -2,6 +2,7 @@
 * Is global illumination broken
 
 ### Todo (in no particular order)
+- [ ] review https://github.com/o3de/o3de.org/discussions/2746
 
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
