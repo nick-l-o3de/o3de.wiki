@@ -3,7 +3,7 @@
 
 ### Todo (in no particular order)
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
-
+- [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
 - [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
