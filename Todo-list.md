@@ -1,7 +1,9 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
-* Is global illumination broken
 
 ### Todo (in no particular order)
+- [ ] Fix diffuse global GI (IN PROGRESS)
+- [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
+- [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
