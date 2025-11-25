@@ -4,6 +4,7 @@
 - [ ] Fix diffuse global GI (PR UP)
 - [ ] Upgrade to latest VS 2022
 - [ ] Try VS 2026 - it has to work since vs2022 is no longer available
+- [ ] Test transform stuff with multiplayer 
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
 - [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
