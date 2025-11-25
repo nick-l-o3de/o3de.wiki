@@ -1,8 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Todo (in no particular order)
-- [ ] Fix diffuse global GI (PR UP)
-- [ ] Upgrade to latest VS 2022
 - [ ] Try VS 2026 - it has to work since vs2022 is no longer available
 - [ ] Test transform stuff with multiplayer 
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
@@ -248,3 +246,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Move openmesh to our own clone.
 - [x] Fix up the inconsistent fast math defines and settings.
 - [x] android setup fix for latest gradle and whatever (again)
+- [x] Fix diffuse global GI
+- [x] Upgrade to latest VS 2022 - no issues in 25.10 or 25.10.1
