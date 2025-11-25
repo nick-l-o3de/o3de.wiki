@@ -5,6 +5,7 @@
 - [ ] Test transform stuff with multiplayer 
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
 - [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
+- [ ] test Assimp As fetchpackage https://github.com/o3de/o3de/pull/19365
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
