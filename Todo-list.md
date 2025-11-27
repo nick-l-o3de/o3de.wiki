@@ -1,7 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Todo (in no particular order)
-- [ ] Try VS 2026 - it has to work since vs2022 is no longer available
+- [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
 - [ ] Test transform stuff with multiplayer 
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
 - [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
@@ -244,6 +244,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
 
 ### DONE ( > 25.10 )
+- [x Try VS 2026 - it has to work since vs2022 is no longer available
 - [x] Move openmesh to our own clone.
 - [x] Fix up the inconsistent fast math defines and settings.
 - [x] android setup fix for latest gradle and whatever (again)
