@@ -3,6 +3,7 @@
 ### Todo (in no particular order)
 - [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
 - [ ] Test transform stuff with multiplayer 
+- [ ] Help with Qt6
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
 - [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
 - [ ] test Assimp As fetchpackage https://github.com/o3de/o3de/pull/19365
