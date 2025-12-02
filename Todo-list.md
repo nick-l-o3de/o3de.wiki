@@ -2,6 +2,11 @@
 
 ### Todo (in no particular order)
 - [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
+- [ ] Fix seedlists for atom and diffuse probe grid [IN PR]
+- [ ] Add seedlist for particle gem
+- [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
+- [ ] review install on release monolithic creating engine.pak out of entire cache
+- [ ] review "building a release game" steps and instructions on website.
 - [ ] Test transform stuff with multiplayer 
 - [ ] Help with Qt6
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
