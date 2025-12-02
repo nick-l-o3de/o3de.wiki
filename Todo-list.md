@@ -68,7 +68,6 @@ Investigate - https://discord.com/channels/805939474655346758/143065738457724121
 
 
 - [ ] Investigate:  Multiplayer client disconnect, then reconnect, causes prediction failures and other issues.  Related to not calling unloadlevel (?)
-- [ ] Diffuse probe grid crashes, investigate.
 - [ ] https://github.com/o3de/o3de/issues/19305 - duplicate fbx in level crash?
 - [ ] Figure this out:  Global Skylight stops working if you quit and restart the editor.  24.04 and 25.10
 - [ ] AP branch token mismatch from causes skipping waiting for criticals.
@@ -250,4 +249,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix up the inconsistent fast math defines and settings.
 - [x] android setup fix for latest gradle and whatever (again)
 - [x] Fix diffuse global GI
+- [x] Diffuse probe grid crashes, investigate.
 - [x] Upgrade to latest VS 2022 - no issues in 25.10 or 25.10.1
