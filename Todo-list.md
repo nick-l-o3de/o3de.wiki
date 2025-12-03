@@ -13,7 +13,6 @@
 - [ ] Test transform stuff with multiplayer 
 - [ ] Help with Qt6
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
-- [ ] Add new raytracing visualization modes (irradiance, emission) (IN PROGRESS, PR UP)
 - [ ] test Assimp As fetchpackage https://github.com/o3de/o3de/pull/19365
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
@@ -259,3 +258,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix diffuse global GI
 - [x] Diffuse probe grid crashes, investigate.
 - [x] Upgrade to latest VS 2022 - no issues in 25.10 or 25.10.1
+- [x] Add new raytracing visualization modes (irradiance, emission)
+
