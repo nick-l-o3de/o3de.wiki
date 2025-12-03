@@ -8,7 +8,6 @@
    * Issue:  Cannot serialize rules properly
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
-
 - [ ] review install on release monolithic creating engine.pak out of entire cache
 - [ ] review "building a release game" steps and instructions on website.
 - [ ] Test transform stuff with multiplayer 
