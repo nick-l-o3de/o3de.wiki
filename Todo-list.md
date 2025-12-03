@@ -5,7 +5,7 @@
 - [ ] Fix seedlists for atom and diffuse probe grid [IN PR]
 - [ ] Add seedlist for particle gem
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
-   * Issue:  Cannot serialize rules properly
+   * Issue:  Cannot serialize rules properly, so rules can't actually work.
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
 - [ ] review install on release monolithic creating engine.pak out of entire cache
