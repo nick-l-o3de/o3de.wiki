@@ -1,11 +1,10 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Todo (in no particular order)
-- [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
-- [ ] Fix seedlists for atom and diffuse probe grid [IN PR]
+- [ ] (READY FOR PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
 - [ ] Add seedlist for particle gem
+- [ ] (IN PR) AssetBundler Issue:  Cannot serialize rules properly, so rules can't actually work.
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
-   * Issue:  Cannot serialize rules properly, so rules can't actually work.
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
 - [ ] review install on release monolithic creating engine.pak out of entire cache
@@ -259,4 +258,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Diffuse probe grid crashes, investigate.
 - [x] Upgrade to latest VS 2022 - no issues in 25.10 or 25.10.1
 - [x] Add new raytracing visualization modes (irradiance, emission)
-
+- [x] Fix seedlists for atom and diffuse probe grid
