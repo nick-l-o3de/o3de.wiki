@@ -20,6 +20,7 @@
 - [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
 - [ ] Profile why having materials showing up in the Asset Browser slows things down insanel (guessing thumbnail gen)
 - [ ] See about thinning out Legacy/CryCommon with things like WINAPI being declared for linux (InterlockedIncrement for example)
+- [ ] Stop iterating into all subobject (engine.json for example) when building a project.  Only active gems!
 - [ ] Investigate Script events changing while in the editor causing corruption.
 1. open the editor
 1. Create a script event asset
