@@ -2,7 +2,9 @@
 
 ### Todo (in no particular order)
 - [ ] (READY FOR PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
-- [ ] Add seedlist for particle gem
+- [ ] Particle Gem:  Fix initial asset builds.
+- [ ] Particle Gem:  Fix crash on inheritance spawns.  (Ready to turn into a PR)
+- [ ] Particle Gem:  Ensure seedlist exists IF it needs to.
 - [ ] (IN PR) AssetBundler Issue:  Cannot serialize rules properly, so rules can't actually work.
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
