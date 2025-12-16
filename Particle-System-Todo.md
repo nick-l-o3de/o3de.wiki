@@ -8,6 +8,7 @@ to change later since people may generate files based on the source data or try 
 - [x] Reorg library, move any public headers meant to interact from other gems into OpenParticle.API library
 - [ ] DOCUMENTATION
 - [ ] Run the library through Address Sanitizer and fix any memory corruption errors found.
+- [ ] It does not work on mobile, apparently due to some tagging issue.  Things need to be tagged to passes or something (not a graphics person)
 
 ## After PREVIEW removal (sooner though, would be nice!)
 
