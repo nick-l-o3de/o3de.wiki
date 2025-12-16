@@ -36,7 +36,7 @@ doesn't necessarily block removal of PREVIEW.
 LONGER TERM
 - [ ] rework virtual const CameraTransform& GetParticleEditorCameraTransform() = 0; to remove the mutex requirement
 - [ ] Consider absorbing some of the controls into the core controls library, like CurveEditor.cpp, Gradient Editor.
-- [ ] Figure out why OpenParticleBrowserWidget.cpp is necessary, instead of using the generic asset browser from O3DE.  Maybe there
+- [x] (REMOVED) Figure out why OpenParticleBrowserWidget.cpp is necessary, instead of using the generic asset browser from O3DE.  Maybe there
   is a way to improve or extend O3DE's asset browser
 - [ ] Check how it interacts with LyShine (UI)
 - [ ] Add any escalation required to the assets.
