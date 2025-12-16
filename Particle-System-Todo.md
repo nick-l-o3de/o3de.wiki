@@ -9,6 +9,7 @@ to change later since people may generate files based on the source data or try 
 - [ ] DOCUMENTATION
 - [ ] Run the library through Address Sanitizer and fix any memory corruption errors found.
 - [ ] It does not work on mobile, apparently due to some tagging issue.  Things need to be tagged to passes or something (not a graphics person)
+- [ ] save the graphics view positions of nodes and stuff into the source particle file instead of a particlelayout file.
 
 ## After PREVIEW removal (sooner though, would be nice!)
 
@@ -31,7 +32,7 @@ doesn't necessarily block removal of PREVIEW.
 - [ ] Investigate ComboBoxWidget.cpp - this should not be necessary to customize so much with proper reflection.
 - [ ] Make it so that the graphics view for the particle systems editor doesn't stack everything on top of each other initially.
   (Why is it a graphics view instead of property view, anyway? do we plan to connect nodes together in the future?
-- [ ] save the graphics view positions of nodes and stuff into the source particle file instead of a particlelayout file.
+
 
 LONGER TERM
 - [ ] rework virtual const CameraTransform& GetParticleEditorCameraTransform() = 0; to remove the mutex requirement
