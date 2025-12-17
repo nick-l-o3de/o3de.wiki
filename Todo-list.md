@@ -1,6 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Todo (in no particular order)
+- [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
+- [ ] Remove the particle preloadlibs (legacy feature, causes a regex to be present in ap)
 - [ ] (READY FOR PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
 - [ ] Particle Gem:  Fix initial asset builds.
 - [ ] Particle Gem:  Fix crash on inheritance spawns.  (Ready to turn into a PR)
