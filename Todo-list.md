@@ -5,10 +5,6 @@
 - [ ] Remove the particle preloadlibs (legacy feature, causes a regex to be present in ap)
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] (READY FOR PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
-- [ ] Particle Gem:  Fix initial asset builds.
-- [ ] Particle Gem:  Fix crash on inheritance spawns.  (Ready to turn into a PR)
-- [ ] Particle Gem:  Ensure seedlist exists IF it needs to.
-- [ ] (IN PR) AssetBundler Issue:  Cannot serialize rules properly, so rules can't actually work.
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
@@ -265,3 +261,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Upgrade to latest VS 2022 - no issues in 25.10 or 25.10.1
 - [x] Add new raytracing visualization modes (irradiance, emission)
 - [x] Fix seedlists for atom and diffuse probe grid
+- [x] AssetBundler Issue:  Cannot serialize rules properly, so rules can't actually work.
+- [x] Particle Gem:  Fix initial asset builds.
+- [x] Particle Gem:  Fix crash on inheritance spawns.
+- [x] Particle Gem:  Ensure seedlist exists IF it needs to.
