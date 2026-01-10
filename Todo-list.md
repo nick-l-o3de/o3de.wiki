@@ -1,7 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current task
-- [ ] Remove the particle preloadlibs (legacy feature, causes a regex to be present in ap)
+- [ ] Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
 - [ ] (ready to submit PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
