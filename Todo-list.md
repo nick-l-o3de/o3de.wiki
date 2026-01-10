@@ -2,7 +2,7 @@
 
 ### Todo (in no particular order)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
-- [ ] Remove the particle preloadlibs (legacy feature, causes a regex to be present in ap)
+- [ ] CURRENTLY WORKING ON: Remove the particle preloadlibs (legacy feature, causes a regex to be present in ap)
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] (READY FOR PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.`
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
