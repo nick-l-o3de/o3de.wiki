@@ -5,6 +5,7 @@
 - [ ] (ready to submit PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
+- [ ] Figure out the situation at https://www.reddit.com/r/O3DE/comments/1q8inmh/python_installing_error_windows/ to do with installing python
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
