@@ -5,7 +5,7 @@
 - [ ] (ready to submit PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
-- [ ] Figure out the situation at https://www.reddit.com/r/O3DE/comments/1q8inmh/python_installing_error_windows/ to do with installing python
+- [ ] Upgrade CMAKE in installer and prefer it when using the PM
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
@@ -257,7 +257,9 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
 
 ### DONE ( > 25.10 )
-- [x Try VS 2026 - it has to work since vs2022 is no longer available
+- [x] Figure out the situation at https://www.reddit.com/r/O3DE/comments/1q8inmh/python_installing_error_windows/ to do with installing python
+   - Was defaulting to CYGWIN cmake.
+- [x] Try VS 2026 - it has to work since vs2022 is no longer available
 - [x] Move openmesh to our own clone.
 - [x] Fix up the inconsistent fast math defines and settings.
 - [x] android setup fix for latest gradle and whatever (again)
