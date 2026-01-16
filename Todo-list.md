@@ -1,15 +1,15 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
-### Current task
+### Current tasks
 - [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
    - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
+- [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
+- [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
+      adding files from scanner.  See discussion from carbonated.
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
-- [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
-      adding files from scanner.
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
-- [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
