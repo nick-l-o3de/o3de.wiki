@@ -1,7 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current task
-
+- [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
+   - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
@@ -106,9 +107,6 @@ Investigate - https://discord.com/channels/805939474655346758/143065738457724121
 [Warning] (AssetManager) - GetAsset called for asset which does not exist in asset catalog and cannot be loaded. Asset may be missing, not processed or moved. AssetId: {A5767C6B-5DB4-5999-A717-4587BEDF5CDE}:7d0
 [Warning] (AssetDatabase) - Load time threshold exceeded: LoadAssetData call for lightingpresets/thumbnail.lightingpreset.azasset took 1726 ms to load 1007 bytes (  0.5698 KB/s)
 ```
-- [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
-   - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
-   - branch: and fix_assetprocessor_dependency_ordering (new branch)
 - [ ] don't duplicate scan folders in AP in the DB - like the registry folder is automatically added, as is assets of a gem. Ignore dupes when adding scan folders in the API
 - [ ] Update other 3p to follow the pattern in miniaudio!
 - [ ] Update openmesh to take advantage of the [] operators, possibly consider going back to a prebuilt package sad face
