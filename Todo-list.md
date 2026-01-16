@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current task
-- [ ] (Currently in PR) Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
 - [ ] (ready to submit PR) Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
@@ -272,3 +271,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Particle Gem:  Fix initial asset builds.
 - [x] Particle Gem:  Fix crash on inheritance spawns.
 - [x] Particle Gem:  Ensure seedlist exists IF it needs to.
+- [x] (Currently in PR) Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
