@@ -6,6 +6,7 @@
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
+- [ ] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
@@ -13,12 +14,10 @@
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
-- [ ] review install on release monolithic creating engine.pak out of entire cache
+- [ ] review install on release monolithic creating engine.pak out of entire cache!
 - [ ] review "building a release game" steps and instructions on website.
-- [ ] Test transform stuff with multiplayer 
 - [ ] Help with Qt6
 - [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
-- [ ] test Assimp As fetchpackage https://github.com/o3de/o3de/pull/19365
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
@@ -271,3 +270,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Particle Gem:  Ensure seedlist exists IF it needs to.
 - [x] Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
 - [x] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
+- [x] Figure out the heirarchical activation stuff by reading / ingesting multiplayer gem code and seeing how it works.
