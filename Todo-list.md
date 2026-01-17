@@ -10,6 +10,7 @@
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
+  * Add an output in the cmake script that says WHERE its using cmake from, if possible (path to binary?)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
