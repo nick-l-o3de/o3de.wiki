@@ -176,7 +176,6 @@ WARNING: The candidate selected for download or install is a yanked version: 're
 Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 ```
 - [ ] why does it take such a long time to open big script canvases?  Anything easy?
-- [ ] make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175
 - [ ] Import messup, need to figure out how to fix the user settings freezing the "assimp use root" setting.
 - [ ] Investigate no hot reload for fbx https://github.com/o3de/o3de/issues/3612
 - [ ] Improve AP display for `Builder is new or has changed` to specify exactly whats going on (is it new?  how did it change?)
@@ -271,3 +270,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
 - [x] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 - [x] Figure out the heirarchical activation stuff by reading / ingesting multiplayer gem code and seeing how it works.
+- [x] DEFUNCT - make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175 
+   * We no longer need an EGAC, the hierarchy-driven activation PR solves this issue on its own.
