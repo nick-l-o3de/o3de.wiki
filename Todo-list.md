@@ -6,7 +6,7 @@
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
-- [ ] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+- [ ] (on hold) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
