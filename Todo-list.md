@@ -1,8 +1,9 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
+- [ ] (IN PR): Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
    - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
+- [ ] (IN PR): fix error popup on initial build about shaders don't exist yet 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
@@ -18,7 +19,7 @@
 - [ ] review install on release monolithic creating engine.pak out of entire cache!
 - [ ] review "building a release game" steps and instructions on website.
 - [ ] Help with Qt6
-- [ ] Fix error popup on initial build about shaders don't exist yet (IN PROGRESS, STASHED)
+
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
