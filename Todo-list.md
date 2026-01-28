@@ -1,13 +1,11 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] (IN PR): Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
-   - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
-- [ ] (IN PR): fix error popup on initial build about shaders don't exist yet 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
 - [ ] (on hold) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+- [ ] Help with Qt6
 
 ### Todo (in no particular order)
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
@@ -18,7 +16,7 @@
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
 - [ ] review install on release monolithic creating engine.pak out of entire cache!
 - [ ] review "building a release game" steps and instructions on website.
-- [ ] Help with Qt6
+
 
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
 - [ ] Is StartingPointInput broken in C++ ?
@@ -274,3 +272,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Figure out the heirarchical activation stuff by reading / ingesting multiplayer gem code and seeing how it works.
 - [x] DEFUNCT - make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175 
    * We no longer need an EGAC, the hierarchy-driven activation PR solves this issue on its own.
+- [x] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
+   - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
+- [x] fix error popup on initial build about shaders don't exist yet 
