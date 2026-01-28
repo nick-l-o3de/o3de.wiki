@@ -276,3 +276,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Re-add the progress shield. fix_assetprocessor_on_demand_processing branchname.
    - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
 - [x] fix error popup on initial build about shaders don't exist yet 
+- [x] Qt6 - Fix drag and drop in EmotionFX parameter window
