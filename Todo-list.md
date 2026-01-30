@@ -9,6 +9,7 @@
 - [ ] Help with Qt6
 
 ### Todo (in no particular order)
+- [ ] Generic asset copy builder similar to Atom AnyBuilder
 - [ ] Upgrade CMAKE in installer and prefer it when using the PM
   * Add an output in the cmake script that says WHERE its using cmake from, if possible (path to binary?)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
