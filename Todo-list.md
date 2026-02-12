@@ -3,7 +3,7 @@
 ### Current tasks
 
 - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
-- [ ] Generic Asset Builder for automatic build of generic assets and dependency discovery.
+- [ ] Generic Asset Builder for automatic build of generic assets and dependency discovery.  Use the atom anybuilder as template.
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
@@ -12,9 +12,6 @@
 - [ ] Help with Qt6
 
 ### Todo (in no particular order)
-- [ ] Generic asset copy builder similar to Atom AnyBuilder
-- [ ] Upgrade CMAKE in installer and prefer it when using the PM
-  * Add an output in the cmake script that says WHERE its using cmake from, if possible (path to binary?)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
@@ -282,3 +279,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] fix error popup on initial build about shaders don't exist yet 
 - [x] Qt6 - Fix drag and drop in EmotionFX parameter window
 - [x] Update PM to use ninja and cmake from the install package preferentially over PATH, if available
+- [x] Add an output in the cmake script that says WHERE its using cmake from, if possible (path to binary?)
+- [x] Make CMAKE use the new policy regarding sub-builds for FetchCONtent so it speeds things up
