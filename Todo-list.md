@@ -1,6 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+
+- [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
@@ -278,3 +280,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
    - branch: fix_assetprocessor_on_demand_processing  (contains all the stuff)
 - [x] fix error popup on initial build about shaders don't exist yet 
 - [x] Qt6 - Fix drag and drop in EmotionFX parameter window
+- [x] Update PM to use ninja and cmake from the install package preferentially over PATH, if available
