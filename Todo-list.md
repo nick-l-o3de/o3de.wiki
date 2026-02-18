@@ -3,13 +3,16 @@
 ### Current tasks
 
 - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
-- [ ] Generic Asset Builder for automatic build of generic assets and dependency discovery.  Use the atom anybuilder as template.
+- [x] (PULL REQUESTED) Generic Asset Builder for automatic build of generic assets and dependency discovery. 
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
 - [ ] (on hold) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
 - [ ] Help with Qt6
+- [ ] "Recent Files" don't work with Asset Editor
+- [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
+- [ ] Update Generic ASset docs.  Or write one if they don't exist.
 
 ### Todo (in no particular order)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
