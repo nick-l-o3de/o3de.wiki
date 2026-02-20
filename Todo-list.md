@@ -4,7 +4,6 @@
 
 - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [x] (PULL REQUESTED) Generic Asset Builder for automatic build of generic assets and dependency discovery. 
-
 - [ ] Can We stop relying on Qt to read some of the file formats?
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
