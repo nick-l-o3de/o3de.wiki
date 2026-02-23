@@ -4,7 +4,7 @@
 
 - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [ ] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
-- [x] (PULL REQUESTED) Generic Asset Builder for automatic build of generic assets and dependency discovery. 
+
 - [ ] Can We stop relying on Qt to read some of the file formats?
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
@@ -288,3 +288,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Make CMAKE use the new policy regarding sub-builds for FetchCONtent so it speeds things up
 - [x] Can we remove CryTextureSquisher?  
    - NOT YET :)
+- [x] Generic Asset Builder for automatic build of generic assets and dependency discovery. 
