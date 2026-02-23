@@ -2,19 +2,18 @@
 
 ### Current tasks
 
-- [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
+- [ ] (on hold untiol cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+   - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [ ] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
-
 - [ ] Can We stop relying on Qt to read some of the file formats?
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
-- [ ] (on hold) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
 - [ ] Help with Qt6
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
-- [ ] Update Generic ASset docs.  Or write one if they don't exist.
+- [ ] verify: Is StartingPointInput broken in C++ ?
 
 ### Todo (in no particular order)
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
@@ -23,10 +22,7 @@
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
 - [ ] review install on release monolithic creating engine.pak out of entire cache!
 - [ ] review "building a release game" steps and instructions on website.
-
-
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
-- [ ] Is StartingPointInput broken in C++ ?
 - [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
 - [ ] Update docs to mention get python. 
 - [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
@@ -45,7 +41,6 @@
 cmake --target AzTestRunner AzCore.Tests 
 AzTestRunner.exe AzCore.Tests AzRunBenchmarks 
 ```
-
 - [ ] Figure AR linux failure out
 ```
  =================================== FAILURES ===================================
@@ -289,3 +284,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Can we remove CryTextureSquisher?  
    - NOT YET :)
 - [x] Generic Asset Builder for automatic build of generic assets and dependency discovery. 
+- [x] Update Generic ASset docs.  Or write one if they don't exist.
