@@ -286,3 +286,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Generic Asset Builder for automatic build of generic assets and dependency discovery. 
 - [x] Update Generic ASset docs.  Or write one if they don't exist.
 - [x] Fix Monolithic Release builds
+- [x] CMake on windows warns if Ninja is not being used on a script only project
+- [x] CMake now reports the target system (ie, Windows)
+
