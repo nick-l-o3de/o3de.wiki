@@ -2,20 +2,19 @@
 
 ### Current tasks
 
-- [ ] (on hold untiol cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+- [ ] (on hold untiil cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
    - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [ ] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
-- [ ] Can We stop relying on Qt to read some of the file formats?
-- [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
 - [ ] Help with Qt6
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
-- [ ] verify: Is StartingPointInput broken in C++ ?
+- [ ] verify: Is StartingPointInput broken in C++?
 
 ### Todo (in no particular order)
+- [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
@@ -29,6 +28,7 @@
 - [ ] Profile why having materials showing up in the Asset Browser slows things down insanel (guessing thumbnail gen)
 - [ ] See about thinning out Legacy/CryCommon with things like WINAPI being declared for linux (InterlockedIncrement for example)
 - [ ] Stop iterating into all subobject (engine.json for example) when building a project.  Only active gems!
+- [ ] Can We stop relying on Qt to read some of the file formats?
 - [ ] Investigate Script events changing while in the editor causing corruption.
 1. open the editor
 1. Create a script event asset
@@ -285,3 +285,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
    - NOT YET :)
 - [x] Generic Asset Builder for automatic build of generic assets and dependency discovery. 
 - [x] Update Generic ASset docs.  Or write one if they don't exist.
+- [x] Fix Monolithic Release builds
