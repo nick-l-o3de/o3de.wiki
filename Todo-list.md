@@ -12,6 +12,7 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
+- [ ] IN PR:  RecastNavigation was causing problems with assimp and static library / shared library.
 
 ### Todo (in no particular order)
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
