@@ -2,8 +2,6 @@
 
 ### Current tasks
 
-- [ ] (on hold untiil cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
-   - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 - [ ] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
 - [ ] I think resizing the viewport on vulkan is crashy again!
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
@@ -14,6 +12,8 @@
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
 - [ ] IN PR:  RecastNavigation was causing problems with assimp and static library / shared library.
+- [ ] (on hold untiil cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+   - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
 
 ### Todo (in no particular order)
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
