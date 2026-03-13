@@ -1,8 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-
-- [ ] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
 - [ ] I think resizing the viewport on vulkan is crashy again!
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
@@ -11,9 +9,9 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
-- [ ] IN PR:  RecastNavigation was causing problems with assimp and static library / shared library.
-- [ ] (on hold untiil cmake 4.2.3) https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
-   - [ ] Update installer package to use cmake 4.2.3 as the included cmake and ninja 1.13.2
+- [ ] IN PR: fix https://github.com/o3de/o3de/issues/19579 (compute queue)
+- [ ]https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+  - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
 
 ### Todo (in no particular order)
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
@@ -290,4 +288,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix Monolithic Release builds
 - [x] CMake on windows warns if Ninja is not being used on a script only project
 - [x] CMake now reports the target system (ie, Windows)
-
+- [x]  RecastNavigation was causing problems with assimp and static library / shared library.
