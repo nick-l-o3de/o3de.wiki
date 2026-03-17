@@ -2,6 +2,8 @@
 
 ### Current tasks
 - [ ] I think resizing the viewport on vulkan is crashy again!
+- [ ] Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
+    - [ ] (related) typing it manually causes a crash!
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
