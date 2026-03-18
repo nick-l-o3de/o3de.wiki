@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] I think resizing the viewport on vulkan is crashy again!
 - [ ] Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
     - [ ] (related) typing it manually causes a crash!
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
@@ -291,3 +290,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] CMake on windows warns if Ninja is not being used on a script only project
 - [x] CMake now reports the target system (ie, Windows)
 - [x]  RecastNavigation was causing problems with assimp and static library / shared library.
+- [x] (submitted to stabilization) I think resizing the viewport on vulkan is crashy again!
+- [x] Fixed issue with latest cmake and path directory casing.
