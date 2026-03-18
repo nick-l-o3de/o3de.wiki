@@ -1,8 +1,9 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
-    - [ ] (related) typing it manually causes a crash!
+- [x] CNR - Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
+    - [x] (PR UPLOADED) (related) typing it manually causes a crash!
+- [ ] - Investigate https://github.com/o3de/o3de/issues/19529
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
