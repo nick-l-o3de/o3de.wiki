@@ -13,6 +13,7 @@
 - [ ] IN PR: fix https://github.com/o3de/o3de/issues/19579 (compute queue)
 - [ ]https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
   - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
+- [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
@@ -271,7 +272,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Particle Gem:  Fix crash on inheritance spawns.
 - [x] Particle Gem:  Ensure seedlist exists IF it needs to.
 - [x] Deprecate legacy CryParticle code, preloadlibs, and related (legacy feature, causes a regex to be present in ap)
-- [x] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 - [x] Figure out the heirarchical activation stuff by reading / ingesting multiplayer gem code and seeing how it works.
 - [x] DEFUNCT - make an EGAC - https://discord.com/channels/805939474655346758/1426268617124614175 
    * We no longer need an EGAC, the hierarchy-driven activation PR solves this issue on its own.
