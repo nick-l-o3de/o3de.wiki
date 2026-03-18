@@ -5,6 +5,7 @@
     - [x] (PR UPLOADED) (related) typing it manually causes a crash!
     - Seems like only INVALID actors/meshes/etc fail to assign.
 - [ ] Investigate https://github.com/o3de/o3de/issues/19529
+- [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
