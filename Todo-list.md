@@ -1,9 +1,10 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [x] CNR - Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
+- [x] could not repro - Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
     - [x] (PR UPLOADED) (related) typing it manually causes a crash!
-- [ ] - Investigate https://github.com/o3de/o3de/issues/19529
+    - Seems like only INVALID actors/meshes/etc fail to assign.
+- [ ] Investigate https://github.com/o3de/o3de/issues/19529
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
@@ -11,8 +12,7 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
-- [ ] IN PR: fix https://github.com/o3de/o3de/issues/19579 (compute queue)
-- [ ]https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+- [ ] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
   - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
 - [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
@@ -293,3 +293,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x]  RecastNavigation was causing problems with assimp and static library / shared library.
 - [x] (submitted to stabilization) I think resizing the viewport on vulkan is crashy again!
 - [x] Fixed issue with latest cmake and path directory casing.
+- [x] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
