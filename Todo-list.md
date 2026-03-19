@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
@@ -10,8 +9,8 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
-
-- [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
+- [ ] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
+- [ ] Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 
 ### Todo (in no particular order)
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
