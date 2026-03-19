@@ -10,8 +10,7 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
-- [ ] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
-  - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
+
 - [ ] Fix Supurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 
 ### Todo (in no particular order)
@@ -297,3 +296,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
     - Seems like only INVALID actors/meshes/etc fail to assign.
 - [x] (in PR) Investigate https://github.com/o3de/o3de/issues/19529 FIXES actor crash https://github.com/o3de/o3de/pull/19646
 - [x] (learn) wth is ANARI (khronos)
+- [x] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
+  - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
