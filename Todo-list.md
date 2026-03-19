@@ -1,12 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [x] could not repro - Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
-    - [x] (PR UPLOADED) (related) typing it manually causes a crash!
-    - Seems like only INVALID actors/meshes/etc fail to assign.
-- [ ] Investigate https://github.com/o3de/o3de/issues/19529
-- [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?\
-- [ ] (learn) wth is ANARI (khronos)
+
+- [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
@@ -296,3 +292,8 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] (submitted to stabilization) I think resizing the viewport on vulkan is crashy again!
 - [x] Fixed issue with latest cmake and path directory casing.
 - [x] fix https://github.com/o3de/o3de/issues/19579 (compute queue)
+- [x] could not repro - Meshes, actors, other assets fail to assign via asset browser, when choosing browse button if they're in a gem
+    - [x] (PR UPLOADED) (related) typing it manually causes a crash!
+    - Seems like only INVALID actors/meshes/etc fail to assign.
+- [x] (in PR) Investigate https://github.com/o3de/o3de/issues/19529 FIXES actor crash https://github.com/o3de/o3de/pull/19646
+- [x] (learn) wth is ANARI (khronos)
