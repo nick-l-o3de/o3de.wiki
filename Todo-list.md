@@ -6,7 +6,7 @@
 - [ ] v-hacd - when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
 - [ ] investiage lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
-- [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
+- [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
 - [ ] Help with Qt6
 - [ ] "Recent Files" don't work with Asset Editor
