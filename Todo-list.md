@@ -2,6 +2,9 @@
 
 ### Current tasks
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
+- [ ] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
+- [ ] v-hacd - when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
+- [ ] investiage lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
