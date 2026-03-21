@@ -2,8 +2,6 @@
 
 ### Current tasks
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
-- [ ] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
-- [ ] v-hacd - when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
 - [ ] investiage lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
@@ -14,8 +12,10 @@
 - [ ] verify: Is StartingPointInput broken in C++?
 - [ ] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 - [ ] Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
+- [ ] Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
 
 ### Todo (in no particular order)
+- [ ] when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
 - [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
 - [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
@@ -300,3 +300,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] (learn) wth is ANARI (khronos)
 - [x] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
   - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
+- [x] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
