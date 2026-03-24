@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
+- [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
 - [ ] investiage lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
