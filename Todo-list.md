@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
+- [ ] Case sensitivity issue with RecastNavigation
 - [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
 - [ ] investiage lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
