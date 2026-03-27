@@ -7,8 +7,8 @@ to change later since people may generate files based on the source data or try 
   an ongoing issue in material editor generated files.
 - [x] Reorg library, move any public headers meant to interact from other gems into OpenParticle.API library
 - [ ] DOCUMENTATION
-- [ ] Run the library through Address Sanitizer and fix any memory corruption errors found.
-- [ ] It does not work on mobile, apparently due to some tagging issue.  Things need to be tagged to passes or something (not a graphics person)
+- [x] Run the library through Address Sanitizer and fix any memory corruption errors found.
+- [ ] Make Mesh rendering work on mobile pipeline, somehow!
 - [ ] save the graphics view positions of nodes and stuff into the source particle file instead of a particlelayout file.
 
 ## After PREVIEW removal (sooner though, would be nice!)
@@ -16,14 +16,14 @@ to change later since people may generate files based on the source data or try 
 The following would be nice to get soon, but doesn't change the file formats of source assets and public APIs, and thus 
 doesn't necessarily block removal of PREVIEW.
 - [x] Replace job system with AZ Job System if possible, we dont need multiple job thread pools running
-- [ ] Move any useful things like CubitInterp into AZCore math if missing.
+- [ ] Move any useful things like CubicInterp into AZCore math if missing.
     - [ ] Add tests for any supplied functions converted from simucore to AzCore
-
-- [ ] Consider moving Noise.h into AZCore math utils and absorbing anything missing.  It has several different noise implementations
+- [ ] Consider moving Noise.h and the Random stuff from simucore into AZCore math utils and absorbing anything missing.  It has several different noise implementations. 
    - [ ] We could also see if the FastNoise library we already use provides these functions
-- [ ] Make AutomatedTesting depend on it and add some sanity tests.
+- [x] Make AutomatedTesting depend on it 
+   - [ ] and add some sanity tests.
 - [x] Revisit dependencies in Particle Builder (Asset processor)
-- [ ] The Particle Thumbnailer just returns   m_pixmap.load(":/AssetEditor/default_document.svg"); (ParticleMaterialThumbnail.cpp)
+- [ ] The Particle Thumbnailer just returns   `m_pixmap.load(":/AssetEditor/default_document.svg");` (ParticleMaterialThumbnail.cpp)
   we can improve this.  It also appears to be attaching to the Material bus for some reason?
 - [ ] Remove the Platform/Android/Android_gem.json and other similar files, they don't do anything
    Before you do this, INVESTIGATE maybe it does something?
@@ -32,7 +32,6 @@ doesn't necessarily block removal of PREVIEW.
 - [ ] Investigate ComboBoxWidget.cpp - this should not be necessary to customize so much with proper reflection.
 - [ ] Make it so that the graphics view for the particle systems editor doesn't stack everything on top of each other initially.
   (Why is it a graphics view instead of property view, anyway? do we plan to connect nodes together in the future?
-
 
 LONGER TERM
 - [ ] rework virtual const CameraTransform& GetParticleEditorCameraTransform() = 0; to remove the mutex requirement
