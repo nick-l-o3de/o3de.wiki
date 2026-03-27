@@ -12,7 +12,6 @@
 - [ ] "Recent Files" don't work with Asset Editor
 - [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
 - [ ] verify: Is StartingPointInput broken in C++?
-- [ ] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
 - [ ] Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 - [ ] Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
 
@@ -304,3 +303,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
 - [x] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
 - [x] Fix OpenParticleSystem dependency builder crash https://github.com/o3de/o3de/pull/19665
+- [x] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
