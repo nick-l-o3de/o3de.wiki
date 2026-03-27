@@ -10,7 +10,7 @@
       adding files from scanner.  See discussion from carbonated.
 - [ ] Help with Qt6
 - [ ] "Recent Files" don't work with Asset Editor
-- [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.
+- [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.  This  is also the case for Particle Editor, other editors.  Find out why you can't just show source files.
 - [ ] verify: Is StartingPointInput broken in C++?
 - [ ] Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 - [ ] Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
