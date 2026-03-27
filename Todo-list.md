@@ -303,3 +303,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] https://github.com/o3de/o3de/pull/19365 - Assimp as fetch package, help out with this
   - Assimp as fetchpackage seems to be broken on clang - find a solution - or revert.
 - [x] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
+- [x] Fix OpenParticleSystem dependency builder crash https://github.com/o3de/o3de/pull/19665
