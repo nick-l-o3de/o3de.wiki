@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Test hair.fbx (downloadeD) to see why it errors.
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [ ] Case sensitivity issue with RecastNavigation
 - [ ] Finish working on i18n!
