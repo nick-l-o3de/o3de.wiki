@@ -13,6 +13,8 @@ to change later since people may generate files based on the source data or try 
 
 The following would be nice to get soon, but doesn't change the file formats of source assets and public APIs, and thus 
 doesn't necessarily block removal of PREVIEW.
+- [ ] Some Way to dynamically spawn and manage particle instances via API.  Expose `Asset<particle>` and a system component to spawn them.
+- [ ] Some way to dynamically set particle properties using an API.
 - [x] Replace job system with AZ Job System if possible, we dont need multiple job thread pools running
 - [ ] Move any useful things like CubicInterp into AZCore math if missing.
     - [ ] Add tests for any supplied functions converted from simucore to AzCore
