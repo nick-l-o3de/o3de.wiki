@@ -3,7 +3,7 @@
 ### Current tasks
 - [ ] Test hair.fbx (downloadeD) to see why it errors.
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
-- [ ] Case sensitivity issue with RecastNavigation
+- [x] (In PR) Case sensitivity issue with RecastNavigation
 - [ ] Finish working on i18n!
 - [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
 - [ ] investiage lua scripts binding to network input components 
