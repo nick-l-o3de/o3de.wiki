@@ -6,7 +6,7 @@
 - [x] (In PR) Case sensitivity issue with RecastNavigation
 - [ ] Finish working on i18n!
 - [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
-- [ ] investiage lua scripts binding to network input components 
+- [ ] investiate lua scripts binding to network input components 
 - [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
