@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Bug: "Level Lacks Parent Entity" error appears when loading a level containing Gradient Transform Modifier component 
 - [ ] Test hair.fbx (downloadeD) to see why it errors.
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [x] (In PR) Case sensitivity issue with RecastNavigation
