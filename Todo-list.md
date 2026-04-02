@@ -2,37 +2,39 @@
 
 ### Current tasks
 - [ ] Bug: "Level Lacks Parent Entity" error appears when loading a level containing Gradient Transform Modifier component 
-- [ ] Test hair.fbx (downloadeD) to see why it errors.
-- [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
-- [ ] Finish working on i18n!
-- [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
-- [ ] investiate lua scripts binding to network input components 
-- [ ] eliminate the level.pak stuff (legacy feature, causes a regex in ap)
-- [ ] Investigate Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
+- [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.
+- [ ] Bug: Why does newspaperdeliverygame run at 20fps until alt tabbed?
+- [ ] Bug: Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
+- [ ] Bug: Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946  Input under linux is broken?  Wayland only? XCB only?  wayland-on-xcb
+    - Related - [ ] Investigation: Is StartingPointInput broken in C++?
+- [ ] Bug: "Recent Files" don't work with Asset Editor
+- [ ] Bug: Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
+- [ ] Improvement: Finish working on i18n!
+- [ ] Investigation: lua scripts binding to network input components 
+- [ ] Improvement: eliminate the level.pak stuff (legacy feature, causes a regex in ap)
+- [ ] Improvement: Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
-- [ ] Help with Qt6
-- [ ] "Recent Files" don't work with Asset Editor
-- [ ] Asset Editor should show the source files on browse and shouldn't require clicking on product.  This  is also the case for Particle Editor, other editors.  Find out why you can't just show source files.
-- [ ] verify: Is StartingPointInput broken in C++?
-- [ ] Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
-- [ ] Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
+- [ ] Improvement: Help with Qt6
+- [ ] Improvement: Asset Editor should show the source files on browse and shouldn't require clicking on product.  This  is also the case for Particle Editor, other editors.  Find out why you can't just show source files.
+
+- [ ] Improve: iterating into all subobject (engine.json for example) when building a project.  Only active gems!
 
 ### Todo (in no particular order)
-- [ ] when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
-- [ ] https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
-- [ ] why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
-- [ ] review AssetBundler usability (add multiple, add wildcards, show missing, etc)
+- [ ] Improve: when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
+- [ ] Improve: https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
+- [ ] Investigate: why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
+- [ ] Improve: review AssetBundler usability (add multiple, add wildcards, show missing, etc)
    * Issue:  Cannot add bulk assets
    * Issue:  Cannot add assets not present on current machine (ie, PC only on PC)
-- [ ] review install on release monolithic creating engine.pak out of entire cache!
-- [ ] review "building a release game" steps and instructions on website.
+- [ ] Bug: review install on release monolithic creating engine.pak out of entire cache!
+- [ ] Improve: review "building a release game" steps and instructions on website.
 - [ ] review https://github.com/o3de/o3de.org/discussions/2746
-- [ ] Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
-- [ ] Update docs to mention get python. 
-- [ ] apparently, animgraphcomponent can't hot reload despite having the code to do so
-- [ ] Profile why having materials showing up in the Asset Browser slows things down insanel (guessing thumbnail gen)
+- [ ] Improve: Update [android generation documentation](https://www.docs.o3de.org/docs/user-guide/platforms/android/generating_android_project_windows/)
+- [ ] Improve: Update docs to mention get python. 
+- [ ] Bug: animgraphcomponent can't hot reload despite having the code to do so
+- [ ] Improve: Profile why having materials showing up in the Asset Browser slows things down insanely (guessing thumbnail gen)
 - [ ] See about thinning out Legacy/CryCommon with things like WINAPI being declared for linux (InterlockedIncrement for example)
-- [ ] Stop iterating into all subobject (engine.json for example) when building a project.  Only active gems!
+
 - [ ] Can We stop relying on Qt to read some of the file formats?
 - [ ] Investigate Script events changing while in the editor causing corruption.
 1. open the editor
