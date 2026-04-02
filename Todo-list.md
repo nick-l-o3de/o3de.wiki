@@ -4,7 +4,6 @@
 - [ ] Bug: "Level Lacks Parent Entity" error appears when loading a level containing Gradient Transform Modifier component 
 - [ ] Test hair.fbx (downloadeD) to see why it errors.
 - [ ] Why does newspaperdeliverygame run at 20fps until alt tabbed?
-- [x] (In PR) Case sensitivity issue with RecastNavigation
 - [ ] Finish working on i18n!
 - [ ] Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946
 - [ ] investiate lua scripts binding to network input components 
@@ -307,3 +306,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
 - [x] Fix OpenParticleSystem dependency builder crash https://github.com/o3de/o3de/pull/19665
 - [x] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
+- [x] (In PR) Case sensitivity issue with RecastNavigation
