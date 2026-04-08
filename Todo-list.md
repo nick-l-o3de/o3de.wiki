@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
 - [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
