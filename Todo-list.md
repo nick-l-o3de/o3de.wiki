@@ -3,6 +3,7 @@
 ### Current tasks
 
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
+  * CNR on Windows, test on linux
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
 - [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
 - [ ] Docs: Particle System Docs!
