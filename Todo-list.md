@@ -5,7 +5,9 @@
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
   * CNR on Windows, test on linux
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
+  * Need clarification on bug
 - [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
+  * CNR on Windows, possibly test on linux
 - [ ] Docs: Particle System Docs!
 - [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.
 - [ ] Bug: Why does newspaperdeliverygame run at 20fps until alt tabbed?
