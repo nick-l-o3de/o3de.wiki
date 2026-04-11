@@ -1,21 +1,21 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-
+- [ ] Docs: Particle System Docs!
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
   * CNR on Windows, test on linux
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
   * Need clarification on bug
 - [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
   * CNR on Windows, possibly test on linux
-- [ ] Docs: Particle System Docs!
-- [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.
-
+- [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.  Too many LODS but we should not crash we should  just ignore excess lods with warnings.
 - [ ] Bug: Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 - [ ] Bug: Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946  Input under linux is broken?  Wayland only? XCB only?  wayland-on-xcb
     - Related - [ ] Investigation: Is StartingPointInput broken in C++?
 - [ ] Bug: "Recent Files" don't work with Asset Editor
+  - retest after the fixes already in PR
 - [ ] Bug: Fix asset browser filter and regular tree behavior, something is wrong with multiple roots
+  - retest after the fixes already in PR
 - [ ] Improvement: Finish working on i18n!
 - [ ] Investigation: lua scripts binding to network input components 
 - [ ] Improvement: eliminate the level.pak stuff (legacy feature, causes a regex in ap)
