@@ -10,7 +10,7 @@
   * CNR on Windows, possibly test on linux
 - [ ] Docs: Particle System Docs!
 - [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.
-- [ ] Bug: Why does newspaperdeliverygame run at 20fps until alt tabbed?
+
 - [ ] Bug: Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 - [ ] Bug: Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946  Input under linux is broken?  Wayland only? XCB only?  wayland-on-xcb
     - Related - [ ] Investigation: Is StartingPointInput broken in C++?
@@ -23,7 +23,7 @@
       adding files from scanner.  See discussion from carbonated.
 - [ ] Improvement: Help with Qt6
 - [ ] Improvement: Asset Editor should show the source files on browse and shouldn't require clicking on product.  This  is also the case for Particle Editor, other editors.  Find out why you can't just show source files.
-
+- [ ] Move all apps to "C" Locale by default, allow other locales to opt in, rather than the other way around (perf issue)
 - [ ] Improve: iterating into all subobject (engine.json for example) when building a project.  Only active gems!
 
 ### Todo (in no particular order)
@@ -181,9 +181,6 @@ return _mm_castsi128_ps(v); // Store as __m128 for compatibility
 - [ ] Editor splash: "Asset processor working" showing when its counting down already.  Show some activity
 - [ ] fix the fasset browsers search, something is super broken about how it treats folders.
 - [ ] AssetBrowser: fix gems to be all at the same node level, not "C: / .. //" etc nonsense.
-- [ ] newspaper game slow runspeed investigate.
-  - seems to be material init / garbage collect
-  - a lot is going to push/pop locale.  Maybe we can just assume C locale for the entire application - test with PL.PL and such
 - [ ] Make some o3de reference models in stl, dae, obj, gltf2, and fbx.
 - [ ] getting started on GitHub docs needs an update.
 - [ ] "requests yanked" warning (requests library needs security update)
@@ -315,4 +312,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] v-hacd - change defaults to 8 hulls, 4 min length, 400,000 voxels. 
 - [x] Fix OpenParticleSystem dependency builder crash https://github.com/o3de/o3de/pull/19665
 - [x] Fix Spurious `[Error] (Prefab) - 'Levels/Graphics/base_empty/base_empty.prefab' lacks 'Entities' container.
-- [x] (In PR) Case sensitivity issue with RecastNavigation
+- [x] Case sensitivity issue with RecastNavigation
+- [x] Bug: Why does newspaperdeliverygame run at 20fps until alt tabbed?
+- [x] newspaper game slow runspeed investigate.
