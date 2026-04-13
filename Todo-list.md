@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Docs: Particle System Docs!
+- [ ] Particle:  Color over time causes compile error in AP.
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
   * CNR on Windows, test on linux
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
