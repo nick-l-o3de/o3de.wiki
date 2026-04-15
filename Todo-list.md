@@ -28,6 +28,16 @@
 - [ ] Improve: iterating into all subobject (engine.json for example) when building a project.  Only active gems!
 
 ### Todo (in no particular order)
+- [ ] Using O3DE in an external project - Make it so that ZLIB only imports if its not already imported.
+   - map 3rdParty::ZLIB to ZLIB::ZLIB and 3rdParty::zlib also, but only if they dont exist
+   - add variables O3DE_MAP_CONFIG_xxxx (where xxx is `PROFILE`, `RELEASE`, `DEBUG`) that do like this inside ly_add_target
+```cmake
+set_target_properties(targetname PROPERTIES
+  MAP_IMPORTED_CONFIG_${O3DE_MAP_PROFILE} profile
+  MAP_IMPORTED_CONFIG_${O3DE_MAP_RELEASE} release
+  )
+```
+so that people can set it to like `RELWITHDEBINFO` and it will use profile for that.
 - [ ] Improve: when asked to decompose a mesh, check it already meets criteria and return input mesh if it does without decomposing.
 - [ ] Improve: https://github.com/o3de/o3de/pull/19332 - benchmark mimalloc combinations
 - [ ] Investigate: why does having a const AZStd::regex at global scope cause massive amounts of stack smash death?  Can we just use std regex?
