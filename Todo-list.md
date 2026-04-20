@@ -1,7 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Docs: Particle System Docs!
+- [x] In PR: Particle System Docs!
 - [ ] Particle Bug:  You cannot remove event handlers.
 - [ ] Particle Bug:  Icon is incorrect on toolbar / missing.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
