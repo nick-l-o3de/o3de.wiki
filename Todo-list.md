@@ -3,7 +3,7 @@
 ### Current tasks
 - [x] In PR: Particle System Docs!
 - [ ] Particle Bug:  You cannot remove event handlers.
-- [ ] Particle Bug:  Icon is incorrect on toolbar / missing.
+- [x] Particle Bug:  Icon is incorrect on toolbar / missing.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
 - [ ] Particle:  Color over time causes compile error in AP.
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
