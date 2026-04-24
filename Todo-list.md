@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [x] In PR: Particle System Docs!
+- [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Particle Bug:  You cannot remove event handlers.
 - [x] Particle Bug:  Icon is incorrect on toolbar / missing.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
