@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [x] In PR: Particle System Docs!
+- [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
 - [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Particle Bug:  You cannot remove event handlers.
 - [x] Particle Bug:  Icon is incorrect on toolbar / missing.
