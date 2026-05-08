@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Clean builds fail due to missing particle dependency (prewarm for example) on material.
 - [x] In PR: Particle System Docs!
 - [ ] Test the SaveData System, make sure its working right.
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
