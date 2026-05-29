@@ -1,15 +1,14 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Clean builds fail due to missing particle dependency (prewarm for example) on material.
-- [x] In PR: Particle System Docs!
+- [ ] Particle System docs - bus API
+- [ ] Particle BusAPI - make sure restart/stop/resume works
 - [ ] Test the SaveData System, make sure its working right.
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
 - [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Particle Bug:  You cannot remove event handlers.
-- [x] Particle Bug:  Icon is incorrect on toolbar / missing.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
-- [ ] Particle:  Color over time causes compile error in AP.
+- [ ] Particle:  Color over time causes compile error in AP. (Need 100% repro)
 - [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
   * CNR on Windows, test on linux
 - [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
@@ -333,3 +332,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Case sensitivity issue with RecastNavigation
 - [x] Bug: Why does newspaperdeliverygame run at 20fps until alt tabbed?
 - [x] newspaper game slow runspeed investigate.
+- [x] Clean builds fail due to missing particle dependency (prewarm for example) on material.
+- [x] In PR: Particle System Docs!
+- [x] Particle Bug:  Icon is incorrect on toolbar / missing.
