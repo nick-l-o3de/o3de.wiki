@@ -337,5 +337,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Particle Bug:  Icon is incorrect on toolbar / missing.
 
 ### DONE ( > 26.05 )
-- [ ] Particle BusAPI - make sure restart/stop/resume works
-- [ ] Particle - buffer overflow ribbons
+- [x] Particle BusAPI - make sure restart/stop/resume works
+- [x] Particle - buffer overflow ribbons
