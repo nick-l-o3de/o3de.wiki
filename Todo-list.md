@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Particle System docs - bus API
 - [ ] Particle BusAPI - make sure restart/stop/resume works
 - [ ] Particle - buffer overflow ribbons
