@@ -3,8 +3,6 @@
 ### Current tasks
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Particle System docs - bus API
-- [ ] Particle BusAPI - make sure restart/stop/resume works
-- [ ] Particle - buffer overflow ribbons
 - [ ] Test the SaveData System, make sure its working right.
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
 - [ ] Bug: Vulkan material editor cannot modify material properties.
@@ -283,7 +281,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
   - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
 
-### DONE ( > 25.10 )
+### DONE ( > 26.05 )
 - [x] Figure out the situation at https://www.reddit.com/r/O3DE/comments/1q8inmh/python_installing_error_windows/ to do with installing python
    - Was defaulting to CYGWIN cmake.
 - [x] Try VS 2026 - it has to work since vs2022 is no longer available
@@ -337,3 +335,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Clean builds fail due to missing particle dependency (prewarm for example) on material.
 - [x] In PR: Particle System Docs!
 - [x] Particle Bug:  Icon is incorrect on toolbar / missing.
+
+### DONE ( > 26.05 )
+- [ ] Particle BusAPI - make sure restart/stop/resume works
+- [ ] Particle - buffer overflow ribbons
