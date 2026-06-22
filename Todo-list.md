@@ -9,12 +9,6 @@
 - [ ] Particle Bug:  You cannot remove event handlers.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
 - [ ] Particle:  Color over time causes compile error in AP. (Need 100% repro)
-- [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
-  * CNR on Windows, test on linux
-- [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
-  * Need clarification on bug
-- [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
-  * CNR on Windows, possibly test on linux
 - [ ] Bug: Test hair.fbx (downloadeD) to see why it errors.  Too many LODS but we should not crash we should  just ignore excess lods with warnings.
 - [ ] Bug: Fix spurious `-- Packaging is not supported for this platform/configuration` and `-- CPack Package Version: 4.2.0`
 - [ ] Bug: Input/movement not working? https://discord.com/channels/805939474655346758/1486105511265959946/1486105511265959946  Input under linux is broken?  Wayland only? XCB only?  wayland-on-xcb
@@ -247,6 +241,14 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 ->DataElement("NodeListSelection", &CoordinateSystemRule::m_originNodeName,
 ```
 -----------
+
+### on hold
+- [ ] Bug: https://github.com/o3de/o3de/issues/19503 - Add Component button in Inspector adds the same components twice
+  * CNR on Windows, test on linux
+- [ ] Bug: https://github.com/o3de/o3de/issues/19575 - Unable to enter asset into components using dialog box
+  * Need clarification on bug
+- [ ] Bug: https://github.com/o3de/o3de/issues/19521 - EBus Events with bool return type return nil in Lua
+  * CNR on Windows, possibly test on linux
 
 ### DONE (25.10, 25.04)
 - [x] Make it always say "using o3de from ..." in configure
