@@ -342,3 +342,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Particle BusAPI - make sure restart/stop/resume works
 - [x] Particle - buffer overflow ribbons
 - [x] Fix lingering entities in multiplayer, deep dive into activation.
+- [x] Fix potential deadlock in AP when jobs are cancelled
+- [x] Fixed a null pointer dereference in track view
