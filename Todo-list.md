@@ -283,7 +283,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] AP Builder exe crashes and restarts (some way of archiving those logs or breaking on crash or something)
   - [x] This could actually just be jobs being cancelled.  Investigate.  (Result: It was just jobs being cancelled, not a crash)
 
-### DONE ( > 26.05 )
+### DONE - 26.05
 - [x] Figure out the situation at https://www.reddit.com/r/O3DE/comments/1q8inmh/python_installing_error_windows/ to do with installing python
    - Was defaulting to CYGWIN cmake.
 - [x] Try VS 2026 - it has to work since vs2022 is no longer available
@@ -338,7 +338,7 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] In PR: Particle System Docs!
 - [x] Particle Bug:  Icon is incorrect on toolbar / missing.
 
-### DONE ( > 26.05 )
+### DONE - 26.10
 - [x] Particle BusAPI - make sure restart/stop/resume works
 - [x] Particle - buffer overflow ribbons
 - [x] Fix lingering entities in multiplayer, deep dive into activation.
