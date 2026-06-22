@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Fix lingering entities in multiplayer, deep dive into activation.
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Particle System docs - bus API
 - [ ] Test the SaveData System, make sure its working right.
@@ -340,3 +339,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 ### DONE ( > 26.05 )
 - [x] Particle BusAPI - make sure restart/stop/resume works
 - [x] Particle - buffer overflow ribbons
+- [x] Fix lingering entities in multiplayer, deep dive into activation.
