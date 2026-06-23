@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] https://github.com/o3de/o3de/issues/19842 Diffuse Probe Grid not saving settings
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Particle System docs - bus API
 - [ ] Test the SaveData System, make sure its working right.
