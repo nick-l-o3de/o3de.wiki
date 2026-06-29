@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Harden the Undo Redo API to more easily find errors (and then fix any found!)
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [ ] Prevent status bar icon from rebuilding itself every 500ms
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
