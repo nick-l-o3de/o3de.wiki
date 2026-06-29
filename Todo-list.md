@@ -1,7 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] https://github.com/o3de/o3de/issues/19842 Diffuse Probe Grid not saving settings
+- [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
+- [ ] Prevent status bar icon from rebuilding itself every 500ms
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Particle System docs - bus API
 - [ ] Test the SaveData System, make sure its working right.
@@ -345,3 +346,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix lingering entities in multiplayer, deep dive into activation.
 - [x] Fix potential deadlock in AP when jobs are cancelled
 - [x] Fixed a null pointer dereference in track view
+- [x] Fix an issue where it would crash on shutdown if you had the Asset Import Settings (FBX, USD) open
+- [x] Fix a crash / memory corruption that can occur if the inspector is open with a search filter string present and it is closed.
+- [x] https://github.com/o3de/o3de/issues/19842 Diffuse Probe Grid not saving settings
