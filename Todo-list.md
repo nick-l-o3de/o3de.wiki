@@ -1,6 +1,7 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Check out the DPE issue at https://discord.com/channels/805939474655346758/1420144310908616725/1522271240637648988
 - [ ] Harden the Undo Redo API to more easily find errors (and then fix any found!)
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [ ] Prevent status bar icon from rebuilding itself every 500ms
