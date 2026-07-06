@@ -1,8 +1,8 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Check out the DPE issue at https://discord.com/channels/805939474655346758/1420144310908616725/1522271240637648988
 - [ ] Harden the Undo Redo API to more easily find errors (and then fix any found!)
+- [ ] Create some basic technical documentation for the DPE.
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [ ] Prevent status bar icon from rebuilding itself every 500ms
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
@@ -351,3 +351,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix an issue where it would crash on shutdown if you had the Asset Import Settings (FBX, USD) open
 - [x] Fix a crash / memory corruption that can occur if the inspector is open with a search filter string present and it is closed.
 - [x] https://github.com/o3de/o3de/issues/19842 Diffuse Probe Grid not saving settings
+- [x] Fixed DPE issue causing asserts/crashes on change notify callbacks.
