@@ -41,3 +41,6 @@ LONGER TERM
 - [ ] Check how it interacts with LyShine (UI)
 - [ ] Add any escalation required to the assets.
 - [ ] Take a look at the hot reloading code
+- [ ] Some way to instantly or quicky set particle textures in the particle editor
+  * Note, texture, not material.  
+  * (Nick Opinion is not necessarily the correct opinion): If I was a user I'd want to just assign a texture directly in the render component.  With Atom, the cleanest way to achieve this would be to have a picker for the material which by default has the correct base material and shader, but then allow overriding of specific slots using Atom's Material Instancing function.  Not by making new actual material files.  Atom allows you to create a material based on another material, and override properties (such as texture) **per instance** without modifying or requiring a new .material file to be creatred, this would be ideal in this case - ie, just choose Sprite Emissive.material and have a field for "override texture".  Under the hood it would not be making NEW material files, it would be instancing "sprite emissive.material" and **overriding** the path to texture for it.
