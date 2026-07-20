@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Harden the Undo Redo API to more easily find errors (and then fix any found!)
+- [ ] can we fix https://github.com/lumbermixalot/RenderJoy
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [ ] Prevent status bar icon from rebuilding itself every 500ms
