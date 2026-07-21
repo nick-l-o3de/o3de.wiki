@@ -1,16 +1,14 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Harden the Undo Redo API to more easily find errors (and then fix any found!)
-- [ ] can we fix https://github.com/lumbermixalot/RenderJoy
+- [ ] Test the SaveData System, make sure its working right.
+- [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Create some basic technical documentation for the DPE.
+- [ ] Particle System docs - bus API
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [ ] Prevent status bar icon from rebuilding itself every 500ms
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
-- [ ] Particle System docs - bus API
-- [ ] Test the SaveData System, make sure its working right.
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
-- [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Particle Bug:  You cannot remove event handlers.
 - [ ] Particle Issue:  Undo is completely absent from the Particle UI
 - [ ] Particle:  Color over time causes compile error in AP. (Need 100% repro)
@@ -353,3 +351,6 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Fix a crash / memory corruption that can occur if the inspector is open with a search filter string present and it is closed.
 - [x] https://github.com/o3de/o3de/issues/19842 Diffuse Probe Grid not saving settings
 - [x] Fixed DPE issue causing asserts/crashes on change notify callbacks.
+- [x] Harden the Undo Redo API to more easily find errors (and then fix any found!)
+- [x] can we fix https://github.com/lumbermixalot/RenderJoy
+  * It needs to bump to ask for Pyside6 instead of pyside2.
