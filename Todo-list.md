@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] Particle System docs - bus API
 - [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
@@ -355,3 +354,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   * It needs to bump to ask for Pyside6 instead of pyside2.
 - [x] Test the SaveData System, make sure its working right.
   * Can't really repro any issue. NMI
+- [x] Bug: Vulkan material editor cannot modify material properties.
+  *CNR , NMI
