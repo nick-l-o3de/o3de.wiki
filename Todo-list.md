@@ -2,6 +2,8 @@
 
 ### Current tasks
 - [ ] Create some basic technical documentation for the DPE.
+- [ ] Investigate Actual Gem Packaging - can we build gems from installer, can we pull their "sdks" out of mixing in bin?
+- [ ] Can we fold paths on windows to be shorter?
 - [ ] Particle System docs - bus API
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
