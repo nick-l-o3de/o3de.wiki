@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Create some basic technical documentation for the DPE.
+- [ ] Upgrade OIIO (and its python module), use that instead of Qt for image processing. (Make sure TGA still works)
 - [ ] Investigate Actual Gem Packaging - can we build gems from installer, can we pull their "sdks" out of mixing in bin?
 - [ ] Can we fold paths on windows to be shorter?
 - [ ] Particle System docs - bus API
