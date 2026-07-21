@@ -1,7 +1,6 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
-- [ ] Test the SaveData System, make sure its working right.
 - [ ] Bug: Vulkan material editor cannot modify material properties.
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] Particle System docs - bus API
@@ -354,3 +353,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
 - [x] Harden the Undo Redo API to more easily find errors (and then fix any found!)
 - [x] can we fix https://github.com/lumbermixalot/RenderJoy
   * It needs to bump to ask for Pyside6 instead of pyside2.
+- [x] Test the SaveData System, make sure its working right.
+  * Can't really repro any issue. NMI
