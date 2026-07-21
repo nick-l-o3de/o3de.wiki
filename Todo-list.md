@@ -3,8 +3,6 @@
 ### Current tasks
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] Particle System docs - bus API
-- [ ] Prevent spin box edit ctrl from causing itself to be dirty each tick
-- [ ] Prevent status bar icon from rebuilding itself every 500ms
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
 - [ ] Particle Bug:  You cannot remove event handlers.
@@ -356,3 +354,5 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   * Can't really repro any issue. NMI
 - [x] Bug: Vulkan material editor cannot modify material properties.
   *CNR , NMI
+- [x] Prevent spin box edit ctrl from causing itself to be dirty each tick
+- [x] Prevent status bar icon from rebuilding itself every 500ms
