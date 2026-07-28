@@ -6,7 +6,7 @@
 - [ ] Investigate Actual Gem Packaging - can we build gems from installer, can we pull their "sdks" out of mixing in bin?
 - [ ] Can we fold paths on windows to be shorter?
 - [ ] Particle System docs - bus API
-- [ ] Update python plugin gem to emit the actual exception in bootstrap.py
+- [ ] Update python plugin gem template to emit the actual exception in bootstrap.py
 - [ ] Discord topic "mouse bug smoothing" https://discord.com/channels/805939474655346758/1508959436515836056
 - [ ] Installer: CMake IMPORTED_LOCATION and IMPORTED_IMPLIB the other way around.
 - [ ] Particle Bug:  You cannot remove event handlers.
