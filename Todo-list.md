@@ -2,7 +2,7 @@
 
 ### Current tasks
 - [ ] Create some basic technical documentation for the DPE.
-- [ ] Upgrade OIIO (and its python module), use that instead of Qt for image processing. (Make sure TGA still works)
+- [ ] (In Progress) Upgrade OIIO (and its python module), use that instead of Qt for image processing. (Make sure TGA still works)
 - [ ] Investigate Actual Gem Packaging - can we build gems from installer, can we pull their "sdks" out of mixing in bin?
 - [ ] Can we fold paths on windows to be shorter?
 - [ ] Particle System docs - bus API
@@ -22,10 +22,9 @@
   - retest after the fixes already in PR
 - [ ] Improvement: Finish working on i18n!
 - [ ] Investigation: lua scripts binding to network input components 
-- [ ] Improvement: eliminate the level.pak stuff (legacy feature, causes a regex in ap)
+- [ ] (partially done) Improvement: eliminate the level.pak stuff (legacy feature, causes a regex in ap)
 - [ ] Improvement: Job Cancellation (AP) - It should be possible to skip re-analysis (even re-scanning) of existing files due to deps, if they come from
       adding files from scanner.  See discussion from carbonated.
-- [ ] Improvement: Help with Qt6
 - [ ] Improvement: Asset Editor should show the source files on browse and shouldn't require clicking on product.  This  is also the case for Particle Editor, other editors.  Find out why you can't just show source files.
 - [ ] Move all apps to "C" Locale by default, allow other locales to opt in, rather than the other way around (perf issue)
 - [ ] Improve: iterating into all subobject (engine.json for example) when building a project.  Only active gems!
@@ -360,3 +359,4 @@ Reason for being yanked: Yanked due to conflicts with CVE-2024-35195 mitigation
   *CNR , NMI
 - [x] Prevent spin box edit ctrl from causing itself to be dirty each tick
 - [x] Prevent status bar icon from rebuilding itself every 500ms
+- [x] Improvement: Help with Qt6
