@@ -2,6 +2,7 @@
 
 ### Current tasks
 - [ ] Create some basic technical documentation for the DPE.
+- [ ] RenderDoc - see if there's way to make it actually pluggable instead of a recompile.
 - [ ] Child Processes should include parameters from parent, like --rhi-device-validation and -rhi
 - [ ] (In Progress) Upgrade OIIO (and its python module), use that instead of Qt for image processing. (Make sure TGA still works)
 - [ ] Investigate Actual Gem Packaging - can we build gems from installer, can we pull their "sdks" out of mixing in bin?
