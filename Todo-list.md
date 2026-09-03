@@ -1,6 +1,9 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
 ### Current tasks
+- [ ] Investigate flaky tests:
+  *  FileWatcherUnitTest/FileWatcherUnitTest_DefaultExclusions.ProjectRootHasCache_FiltersAsExpected/0, where GetParam() = false
+  *  ActionManagerFixture.VerifyActionHotkeyTriggered
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] RenderDoc - see if there's way to make it actually pluggable instead of a recompile.
 - [ ] Child Processes should include parameters from parent, like --rhi-device-validation and -rhi
