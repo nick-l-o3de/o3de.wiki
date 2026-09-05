@@ -1,5 +1,11 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
+### Quick 26100 bug notes (to investigate)
+* FBX scene settings change did not ever "finish" saving .
+* LODs were all wrong on existing assets.  Could be just basic settings.
+
+
+
 ### Current tasks
 - [ ] Investigate flaky tests:
   *  FileWatcherUnitTest/FileWatcherUnitTest_DefaultExclusions.ProjectRootHasCache_FiltersAsExpected/0, where GetParam() = false
