@@ -1,12 +1,12 @@
 * See also [Particle System Todo](https://github.com/nick-l-o3de/o3de/wiki/Particle-System-Todo)
 
-### Quick 26100 bug notes (to investigate)
-* FBX scene settings change did not ever "finish" saving .
-* LODs were all wrong on existing assets.  Could be just basic settings.
-
-
 
 ### Current tasks
+- [ ] Investigate Console multiplayer replication
+```cpp
+AZ_CVAR(uint32_t, vsync_interval, 1, OnVsyncIntervalChanged, AZ::ConsoleFunctorFlags::Null, "Set swapchain vsync interval");
+```
+was replicating this value to clients.  We may need to scan code for `AZ::ConsoleFunctorFlags::Null` and make sure client only settings are set instead to `AZ::ConsoleFunctorFlags::DontReplicate`
 - [ ] Investigate flaky tests:
   *  FileWatcherUnitTest/FileWatcherUnitTest_DefaultExclusions.ProjectRootHasCache_FiltersAsExpected/0, where GetParam() = false
   *  ActionManagerFixture.VerifyActionHotkeyTriggered
