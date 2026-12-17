@@ -7,9 +7,6 @@
 AZ_CVAR(uint32_t, vsync_interval, 1, OnVsyncIntervalChanged, AZ::ConsoleFunctorFlags::Null, "Set swapchain vsync interval");
 ```
 was replicating this value to clients.  We may need to scan code for `AZ::ConsoleFunctorFlags::Null` and make sure client only settings are set instead to `AZ::ConsoleFunctorFlags::DontReplicate`
-- [ ] Investigate flaky tests:
-  *  FileWatcherUnitTest/FileWatcherUnitTest_DefaultExclusions.ProjectRootHasCache_FiltersAsExpected/0, where GetParam() = false
-  *  ActionManagerFixture.VerifyActionHotkeyTriggered
 - [ ] Create some basic technical documentation for the DPE.
 - [ ] RenderDoc - see if there's way to make it actually pluggable instead of a recompile.
 - [ ] Child Processes should include parameters from parent, like --rhi-device-validation and -rhi
